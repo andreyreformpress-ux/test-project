@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-16T22:04:29.767Z",
-  "updatedAtLocal": "17 декабря 2026 г. в 01:04",
+  "updatedAt": "2026-12-17T02:59:32.965Z",
+  "updatedAtLocal": "17 декабря 2026 г. в 05:59",
   "failedSources": [
     "Интерфакс"
   ],
   "staleTelegram": [],
-  "total": 100,
+  "total": 97,
   "categories": [
     {
       "id": "models",
@@ -480,36 +480,6 @@
       "label": "Регулирование",
       "items": [
         {
-          "title": "Трамп: США могут принять меры по регулированию ИИ, если это сделает Китай",
-          "summary": "Американский лидер отметил, что обсуждал этот вопрос на двусторонней встрече с председателем КНР Си Цзиньпином",
-          "link": "https://tass.ru/mezhdunarodnaya-panorama/28425275",
-          "source": "ТАСС",
-          "type": "site",
-          "sourceUrl": "https://tass.ru/rss/v2.xml",
-          "date": "2026-12-16T21:51:05.000Z",
-          "category": "policy"
-        },
-        {
-          "title": "ЕК предупредила о предстоящих на Новый год кибератаках в ЕС с использованием ИИ",
-          "summary": "Техники хакерских вторжений остались практически неизменными, но качественно выросла их быстрота и интенсивность применения, отметила служба кибербезопасности Еврокомиссии CERT-EU",
-          "link": "https://tass.ru/mezhdunarodnaya-panorama/28425055",
-          "source": "ТАСС",
-          "type": "site",
-          "sourceUrl": "https://tass.ru/rss/v2.xml",
-          "date": "2026-12-16T18:51:48.000Z",
-          "category": "policy"
-        },
-        {
-          "title": "NYT: Google разрешила использовать в школах свой поисковик без функций ИИ",
-          "summary": "Компания также согласилась выплатить штраф в $1 млрд в рамках урегулирования претензий со стороны Федеральной торговой комиссии США",
-          "link": "https://tass.ru/ekonomika/28425053",
-          "source": "ТАСС",
-          "type": "site",
-          "sourceUrl": "https://tass.ru/rss/v2.xml",
-          "date": "2026-12-16T18:50:45.000Z",
-          "category": "policy"
-        },
-        {
           "title": "New York Times заключила с Google соглашение о лицензировании контента для ИИ",
           "summary": "Газета New York Times заключила с Google соглашение о лицензировании контента для систем искусственного интеллекта. Договор позволит Google использовать контент NYT для отображения сводок и коротких отрывков в таких…",
           "link": "https://habr.com/ru/articles/1120848/?utm_campaign=1120848&utm_source=habrahabr&utm_medium=rss",
@@ -635,6 +605,16 @@
       "id": "applications",
       "label": "Применение и инструменты",
       "items": [
+        {
+          "title": "Эксперт Комлев заявил, что Запад делает ИИ инструментом переписывания истории",
+          "summary": "",
+          "link": "https://tass.ru/obschestvo/28425339",
+          "source": "ТАСС",
+          "type": "site",
+          "sourceUrl": "https://tass.ru/rss/v2.xml",
+          "date": "2026-12-16T23:09:41.000Z",
+          "category": "applications"
+        },
         {
           "title": "Как проверять сгенерированные LLM спецификации TLA+ после успешного запуска TLC",
           "summary": "У меня есть две модели обратного отсчёта от четырёх до нуля. TLC для обеих пишет Model checking completed. No error has been found. В отчётах совпадают число сгенерированных состояний, число различных состояний и…",
@@ -824,16 +804,6 @@
           "sourceUrl": "https://www.cnews.ru/inc/rss/news.xml",
           "date": "2026-12-15T14:50:00.000Z",
           "category": "applications"
-        },
-        {
-          "title": "Пожалуйста, скажите, что это фейк: чувак записал на iPhone, как вводит пароль от своего аккаунта и GPT-6",
-          "summary": "Пожалуйста, скажите, что это фейк: чувак записал на iPhone, как вводит пароль от своего аккаунта и GPT-6.3 Astra смогла расшифровать текст 😣Пароли вводим только с закрытыми глазами.",
-          "link": "https://t.me/neuraldvig/12216",
-          "source": "Нейродвиж",
-          "type": "telegram",
-          "sourceUrl": "https://t.me/neuraldvig",
-          "date": "2026-12-14T21:46:22.000Z",
-          "category": "applications"
         }
       ]
     },
@@ -841,6 +811,76 @@
       "id": "misc",
       "label": "Разное",
       "items": [
+        {
+          "title": "\"Рамблер\" создал ИИ, помогающий редакциям СМИ оценить реакцию на материал",
+          "summary": "Вся цепочка проверок занимает не больше минуты, на выходе редактор получает полный качественный анализ созданного контента, сообщили в портале",
+          "link": "https://tass.ru/obschestvo/28425539",
+          "source": "ТАСС",
+          "type": "site",
+          "sourceUrl": "https://tass.ru/rss/v2.xml",
+          "date": "2026-12-17T02:34:01.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "Трамп: Amazon и Microsoft обязуются создать комитеты по контролю за ИИ",
+          "summary": "Независимые комитеты будут призваны следить за развитием искусственного интеллекта, отметил президент США",
+          "link": "https://tass.ru/obschestvo/28425429",
+          "source": "ТАСС",
+          "type": "site",
+          "sourceUrl": "https://tass.ru/rss/v2.xml",
+          "date": "2026-12-17T00:55:31.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "Мосбиржа запустила МСР-коннектор для ИИ-агентов",
+          "summary": "Коннектор будет предоставлять доступ к набору биржевых данных для инвестанализа, в том числе котировки и позиции участников торгов по фьючерам с задержкой в 15 минут",
+          "link": "https://tass.ru/ekonomika/28425421",
+          "source": "ТАСС",
+          "type": "site",
+          "sourceUrl": "https://tass.ru/rss/v2.xml",
+          "date": "2026-12-17T00:35:23.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "В \"Кросстехе\" допустили трехкратный рост атак на ИИ-агентов в РФ в 2027 году",
+          "summary": "До 90% организаций внедряют ИИ-агентов, не проработав меры ИБ перед этим, уточнили в интеграторе",
+          "link": "https://tass.ru/ekonomika/28425387",
+          "source": "ТАСС",
+          "type": "site",
+          "sourceUrl": "https://tass.ru/rss/v2.xml",
+          "date": "2026-12-17T00:12:55.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "Google выплатит миллиард долларов из-за проблем с ИИ в школах США",
+          "summary": "",
+          "link": "https://ria.ru/20261217/google-2138983569.html",
+          "source": "РИА Новости",
+          "type": "site",
+          "sourceUrl": "https://ria.ru/export/rss2/archive/index.xml",
+          "date": "2026-12-16T22:19:49.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "Как я в 15 лет с помощью DeepSeek собрал и запустил коммерческий сервис анализа отзывов с 2ГИС и Яндекс Карт",
+          "summary": "Привет, Хабр. Мне 15 лет, и я решил проверить, реально ли собрать с нуля небольшой B2B-сервис с легальным приёмом оплат, настроить эквайринг и довести всё до рабочего релиза…",
+          "link": "https://habr.com/ru/articles/1121014/?utm_campaign=1121014&utm_source=habrahabr&utm_medium=rss",
+          "source": "Хабр · ИИ",
+          "type": "site",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "date": "2026-12-16T22:18:56.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "Ночное-полезное: превращаем скучные презентации в целые интерактивные 3D-шоу — появился опенсорсный скилл",
+          "summary": "Ночное-полезное: превращаем скучные презентации в целые интерактивные 3D-шоу — появился опенсорсный скилл Carl-3D-PPT для Claude Code, Codex и Antigravity 😎Скилл позволяет превращать презентации и доклады в 3D-сцены с…",
+          "link": "https://t.me/neuraldvig/12246",
+          "source": "Нейродвиж",
+          "type": "telegram",
+          "sourceUrl": "https://t.me/neuraldvig",
+          "date": "2026-12-16T22:06:06.000Z",
+          "category": "misc"
+        },
         {
           "title": "Как устроен OpenAI Skydive и почему будущее за рилтайм агентами",
           "summary": "OpenAI только что громко выпустили Skydive. Теперь вы можете управлять своим маком голосом в реальном времени. Новшество в том, что всё происходит гораздо быстрее, чем раньше…",
@@ -852,7 +892,7 @@
           "category": "misc"
         },
         {
-          "title": "ИИ-пузырь лопнул: итоги от Polymarket",
+          "title": "ИИ-пузырь лопнул: контракт на Polymarket закрыли",
           "summary": "ИИ-пузырь наконец-то лопнул, а никто и не заметил. 16 декабря на платформе для ставок на прогнозы Polymarket разрешился контракт «AI bubble burst in 2026?». Читать далее",
           "link": "https://habr.com/ru/companies/bothub/articles/1121002/?utm_campaign=1121002&utm_source=habrahabr&utm_medium=rss",
           "source": "Хабр · ИИ",
@@ -969,76 +1009,6 @@
           "type": "site",
           "sourceUrl": "https://www.ixbt.com/export/news.rss",
           "date": "2026-12-16T17:31:00.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "Пользователь показал, что GPT‑6.3 Astra умеет восстанавливать документы после офисного шредера",
-          "summary": "Пользователь под ником thijs показал , что нейросеть GPT‑6.3 Astra умеет восстанавливать документы по кусочкам после офисного шредера на основе данных сканов обрывков…",
-          "link": "https://habr.com/ru/articles/1120916/?utm_campaign=1120916&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · ИИ",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-16T17:05:20.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "ChatGPT собрал документы из шредераАвтор пропустил через шредер четыре документа, отсканировал кучу обрезков и",
-          "summary": "ChatGPT собрал документы из шредераАвтор пропустил через шредер четыре документа, отсканировал кучу обрезков и скинул в GPT-6.3 Astra. Через 20 минут нейронка собрала все четыре обратно…",
-          "link": "https://t.me/gptpublic/6836",
-          "source": "ChatGPT · Нейросети",
-          "type": "telegram",
-          "sourceUrl": "https://t.me/gptpublic",
-          "date": "2026-12-16T16:54:08.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "Даже если снабдить всех разработчиков ИИ-агентами, команда не обязательно начнёт работать быстрее — об этом",
-          "summary": "Даже если снабдить всех разработчиков ИИ-агентами, команда не обязательно начнёт работать быстрее — об этом рассказал управляющий директор СберТеха и лидер GitVerse Анатолий Шипов в колонке для Код.ру…",
-          "link": "https://t.me/neuraldvig/12244",
-          "source": "Нейродвиж",
-          "type": "telegram",
-          "sourceUrl": "https://t.me/neuraldvig",
-          "date": "2026-12-16T16:50:03.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "10 лет назад моей профессии предсказали вымирание, но она процветает и сегодня",
-          "summary": "Когда-то давно я был сисадмином и однажды ко мне постучались посланники светлого будущего с новостями, что меня скоро заменят. С тех пор серверы не исчезли, сети не перестали переносить терабайты данных, а датацентры…",
-          "link": "https://habr.com/ru/articles/1119322/?utm_campaign=1119322&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · ИИ",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-16T15:21:44.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "🎈 Шесть детей, одна ёлка и ни одного аниматораЗнакомо? Вы позвали на домашнюю ёлку «пару друзей с детьми»",
-          "summary": "🎈 Шесть детей, одна ёлка и ни одного аниматораЗнакомо? Вы позвали на домашнюю ёлку «пару друзей с детьми». Пришло шестеро, от трёх до десяти лет…",
-          "link": "https://t.me/chatgpt_try/379",
-          "source": "TryChatGPT.ru",
-          "type": "telegram",
-          "sourceUrl": "https://t.me/chatgpt_try",
-          "date": "2026-12-16T15:20:21.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "Россияне смогут бесплатно пользоваться ИИ-агентом",
-          "summary": "С 16 декабря «Яндекс» на месяц открывает всем жителям России бесплатный доступ к персональному ИИ-агенту. В преддверии...",
-          "link": "https://www.cnews.ru/news/line/2026-12-16_rossiyane_smogut_besplatno",
-          "source": "CNews",
-          "type": "site",
-          "sourceUrl": "https://www.cnews.ru/inc/rss/news.xml",
-          "date": "2026-12-16T15:00:00.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "AI Gateway: как мы мигрировали с LiteLLM на APISIX",
-          "summary": "Привет, Хабр! В предыдущей статье я рассказывал про устройство AI инференс-кластера, развернутого в компании YADRO. Одной из его частей являлся компонент AI Gateway на базе open-source проекта LiteLLM …",
-          "link": "https://habr.com/ru/companies/yadro/articles/1120678/?utm_campaign=1120678&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · ИИ",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-16T14:40:47.000Z",
           "category": "misc"
         }
       ]
