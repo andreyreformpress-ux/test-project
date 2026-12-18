@@ -1,16 +1,26 @@
 {
-  "updatedAt": "2026-12-17T20:56:08.864Z",
-  "updatedAtLocal": "17 декабря 2026 г. в 23:56",
+  "updatedAt": "2026-12-18T00:12:54.374Z",
+  "updatedAtLocal": "18 декабря 2026 г. в 03:12",
   "failedSources": [
     "Интерфакс"
   ],
   "staleTelegram": [],
-  "total": 96,
+  "total": 97,
   "categories": [
     {
       "id": "models",
       "label": "Модели и релизы",
       "items": [
+        {
+          "title": "От GPT-6.3 Astra невозможно спрятаться — моделька выбивает безумные 24 993 баллов из 25 000 возможных в GeoGuessr",
+          "summary": "От GPT-6.3 Astra невозможно спрятаться — моделька выбивает безумные 24 993 баллов из 25 000 возможных в GeoGuessr 🤔Даже нажимать ничего не нужно — ИИ сам откроет браузер и по картам определит точное местоположение…",
+          "link": "https://t.me/neuraldvig/12254",
+          "source": "Нейродвиж",
+          "type": "telegram",
+          "sourceUrl": "https://t.me/neuraldvig",
+          "date": "2026-12-17T21:52:26.000Z",
+          "category": "models"
+        },
         {
           "title": "Perplexity выпустила открытую ИИ-модель Hydra 1 Flash, которая сама научилась управлять командами агентов",
           "summary": "",
@@ -199,16 +209,6 @@
           "type": "telegram",
           "sourceUrl": "https://t.me/AI_Chad",
           "date": "2026-12-13T16:34:46.000Z",
-          "category": "models"
-        },
-        {
-          "title": "Опа, мой любимый харнес для GLM добрался до стабильного релиза!Charm выпустила Crush 1",
-          "summary": "Опа, мой любимый харнес для GLM добрался до стабильного релиза!Charm выпустила Crush 1.0, терминальный кодинг-агент для почти любой модели…",
-          "link": "https://t.me/neuro_channel/3326",
-          "source": "Нейросети · Инструменты",
-          "type": "telegram",
-          "sourceUrl": "https://t.me/neuro_channel",
-          "date": "2026-12-12T15:06:32.000Z",
           "category": "models"
         }
       ]
@@ -440,6 +440,16 @@
       "label": "Регулирование",
       "items": [
         {
+          "title": "Трамп обсудил с Си Цзиньпином единые меры регулирования ИИ",
+          "summary": "Президент США допустил принятие таких мер",
+          "link": "https://tass.ru/ekonomika/28429945",
+          "source": "ТАСС",
+          "type": "site",
+          "sourceUrl": "https://tass.ru/rss/v2.xml",
+          "date": "2026-12-17T21:00:10.000Z",
+          "category": "policy"
+        },
+        {
           "title": "Хакеры взломали Министерство юстиции США с помощью ИИ и получили доступ к данным сотрудников",
           "summary": "",
           "link": "https://www.ixbt.com/news/2026/12/17/xakery-vzlomali-ministerstvo-iusticii-ssa-s-pomoshhiu-ii-i-polucili-dostup-k-dannym-sotrudnikov.html",
@@ -596,7 +606,7 @@
       "label": "Применение и инструменты",
       "items": [
         {
-          "title": "Нужно ли нам проектировать интерфейсы под ИИ?",
+          "title": "Нужно ли нам проектировать интерфейсы под ИИ?",
           "summary": "Сегодня всё больше приложений получают встроенных ИИ-ассистентов, а внешние агенты учатся взаимодействовать с веб-сайтами через браузер…",
           "link": "https://habr.com/ru/articles/1121672/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121672",
           "source": "Хабр",
@@ -862,23 +872,13 @@
           "category": "misc"
         },
         {
-          "title": "Почти миллион строк и десять ИИ-агентов. Что я им показал, прежде чем они начали хорошо строить",
+          "title": "Почти миллион строк и десять ИИ‑агентов. Что я им показал, прежде чем они начали хорошо строить",
           "summary": "Сколько кода в вашем проекте сейчас пишут агенты, и что вы им принципиально не отдаёте? Я автор redb, redb.Route, Tsak и redb.Identity: это библиотеки для .NET, которые выходят на nuget.org …",
           "link": "https://habr.com/ru/articles/1121656/?utm_campaign=1121656&utm_source=habrahabr&utm_medium=rss",
           "source": "Хабр · ИИ",
           "type": "site",
           "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
           "date": "2026-12-17T19:49:41.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "Журнал Science признал математические открытия ИИ главным научным прорывом года",
-          "summary": "Языковые модели помогли найти доказательства, в частности, для гипотезы Римана и уравнения Навье-Стокса",
-          "link": "https://tass.ru/nauka/28429837",
-          "source": "ТАСС",
-          "type": "site",
-          "sourceUrl": "https://tass.ru/rss/v2.xml",
-          "date": "2026-12-17T19:04:10.000Z",
           "category": "misc"
         },
         {
@@ -922,16 +922,6 @@
           "category": "misc"
         },
         {
-          "title": "Эксперт: нынешние модели ИИ могут найти уязвимости во многих IT-системах",
-          "summary": "",
-          "link": "https://ria.ru/20261217/ii-2139297892.html",
-          "source": "РИА Новости",
-          "type": "site",
-          "sourceUrl": "https://ria.ru/export/rss2/archive/index.xml",
-          "date": "2026-12-17T17:55:00.000Z",
-          "category": "misc"
-        },
-        {
           "title": "Как мы сделали анализатор диска и AI-моделей на .NET 10, Svelte 5 и WebView2 без прав админа",
           "summary": "На диске осталось 297 ГБ. Вчера их было заметно больше. Открываю анализатор и вижу папку с моделями на 104 ГБ. Можно ли вернуть хотя бы 42 ГБ, если две модели выглядят одинаково? Этот сценарий можно проверить в браузере…",
           "link": "https://habr.com/ru/articles/1121614/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1121614",
@@ -942,7 +932,7 @@
           "category": "misc"
         },
         {
-          "title": "В Anthropic считают, что технологическая сингулярность уже началась",
+          "title": "В Anthropic считают, что технологическая сингулярность уже началась",
           "summary": "В Anthropic считают, что технологическая сингулярность наступила ещё летом 2026 года. По словам сооснователя компании Джека Кларка, темпы научных открытий с помощью ИИ вскоре могут стать настолько высокими, что человек…",
           "link": "https://habr.com/ru/companies/otus/articles/1121576/?utm_campaign=1121576&utm_source=habrahabr&utm_medium=rss",
           "source": "Хабр · ИИ",
@@ -999,6 +989,26 @@
           "type": "site",
           "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
           "date": "2026-12-17T14:13:41.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "Ещё один пример применения ИИ в фундаментальной науке.Пока одни модели генерируют тексты и картинки, другие",
+          "summary": "Ещё один пример применения ИИ в фундаментальной науке.Пока одни модели генерируют тексты и картинки, другие помогают искать следы космических частиц на дне Байкала…",
+          "link": "https://t.me/neuro_channel/3343",
+          "source": "Нейросети · Инструменты",
+          "type": "telegram",
+          "sourceUrl": "https://t.me/neuro_channel",
+          "date": "2026-12-17T14:03:01.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "Yandex Cloud, МФТИ и ОИЯИ объединились, чтобы создать нейросеть для одного из крупнейших нейтринных телескопов мира на Байкале",
+          "summary": "",
+          "link": "https://www.ixbt.com/news/2026/12/17/yandex-cloud-mfti-i-oiiai-obieedinilis-ctoby-sozdat-neiroset-dlia-odnogo-iz-krupneisix-neitrinnyx-teleskopov-mira-na-baikale.html",
+          "source": "iXBT",
+          "type": "site",
+          "sourceUrl": "https://www.ixbt.com/export/news.rss",
+          "date": "2026-12-17T13:51:00.000Z",
           "category": "misc"
         }
       ]
