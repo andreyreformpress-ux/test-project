@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T21:52:51.200Z",
-  "updatedAtLocal": "20 декабря 2026 г. в 00:52",
+  "updatedAt": "2026-12-20T00:26:16.390Z",
+  "updatedAtLocal": "20 декабря 2026 г. в 03:26",
   "failedSources": [
     "Интерфакс"
   ],
@@ -11,6 +11,16 @@
       "id": "models",
       "label": "Модели и релизы",
       "items": [
+        {
+          "title": "Нейросеть научилась превращать схематичные карты в реалистичные 3D-города — исследователи из KAIST представили",
+          "summary": "Нейросеть научилась превращать схематичные карты в реалистичные 3D-города — исследователи из KAIST представили Planopolis. Модель принимает карту с расположением объектов и высотами зданий, после чего создаёт…",
+          "link": "https://t.me/neuraldvig/12266",
+          "source": "Нейродвиж",
+          "type": "telegram",
+          "sourceUrl": "https://t.me/neuraldvig",
+          "date": "2026-12-19T23:18:25.000Z",
+          "category": "models"
+        },
         {
           "title": "Ruach Studio 2.2.0 и YuE2-RS-FTW-4.6B v2 — углубление модели и новый декодер",
           "summary": "Ruach Studio 2.2.0 вышла 14 декабря, и модель по умолчанию в ней теперь наша YuE2-RS-FTW-4.6B v2: открытая YuE2-3B от m-a-p, выращенная в глубину с 28 до 38 слоёв в каждой из двух башен и дообученная дома на трёх RTX…",
@@ -39,16 +49,6 @@
           "type": "site",
           "sourceUrl": "https://www.ixbt.com/export/news.rss",
           "date": "2026-12-19T11:36:00.000Z",
-          "category": "models"
-        },
-        {
-          "title": "Nvidia выпустила открытую ИИ-модель для программирования с миллионом учебных сред",
-          "summary": "",
-          "link": "https://www.ixbt.com/news/2026/12/19/nvidia-vypustila-otkrytuiu-ii-model-dlia-programmirovaniia-s-millionom-ucebnyx-sred.html",
-          "source": "iXBT",
-          "type": "site",
-          "sourceUrl": "https://www.ixbt.com/export/news.rss",
-          "date": "2026-12-19T07:27:00.000Z",
           "category": "models"
         },
         {
@@ -384,16 +384,6 @@
           "category": "research"
         },
         {
-          "title": "Anthropic ограничит исследования ИИ в новых версиях Claude Opus",
-          "summary": "",
-          "link": "https://www.ixbt.com/news/2026/12/19/anthropic-ogranicit-issledovaniia-ii-v-novyx-versiiax-claude-opus.html",
-          "source": "iXBT",
-          "type": "site",
-          "sourceUrl": "https://www.ixbt.com/export/news.rss",
-          "date": "2026-12-19T07:21:00.000Z",
-          "category": "research"
-        },
-        {
           "title": "Первое нормальное исследование найма, зарплат, влияния ИИ и перспектив IT‑отрасли в России и мире",
           "summary": "Многие из нас в текущей ситуации испытывают беспокойство. Уважаемые доны в последнее время опубликовали ряд статей на Хабре, и массу комментариев, посвященных судьбе IT-индустрии в целом, и специалистов в частности…",
           "link": "https://habr.com/ru/articles/1122204/?utm_campaign=1122204&utm_source=habrahabr&utm_medium=rss",
@@ -529,6 +519,16 @@
       "id": "policy",
       "label": "Регулирование",
       "items": [
+        {
+          "title": "Инженер Google уволился и предупредил о рисках катастрофы из-за ИИ",
+          "summary": "Возможный инцидент из-за развития технологий может быть похож на аварию на Чернобыльской АЭС, так как \"спровоцирует мощную негативную реакцию и поспешное регулирование отрасли\", допустил Нил Нанда",
+          "link": "https://tass.ru/obschestvo/28435889",
+          "source": "ТАСС",
+          "type": "site",
+          "sourceUrl": "https://tass.ru/rss/v2.xml",
+          "date": "2026-12-19T22:58:48.000Z",
+          "category": "policy"
+        },
         {
           "title": "ChatGPT вместо куратора: суд обязал владелицу московской онлайн-школы выплатить почти 100 тысяч рублей из-за замены наставника на ИИ",
           "summary": "У самой школы при этом не было лицензии.",
@@ -872,6 +872,46 @@
       "label": "Разное",
       "items": [
         {
+          "title": "Нужно ли дробить задачи для локальной модели? Ищем предел Qwen4 на RTX 3090",
+          "summary": "Считается, что локальным моделям нельзя давать большие задачи: контекст маленький, внимание рассеивается, поэтому работу надо резать на мелкие кусочки и скармливать по одному…",
+          "link": "https://habr.com/ru/articles/1122532/?utm_campaign=1122532&utm_source=habrahabr&utm_medium=rss",
+          "source": "Хабр · ИИ",
+          "type": "site",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "date": "2026-12-19T23:30:09.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "СМИ: минимум 24 специалиста по ИИ уволились из ведущих компаний США",
+          "summary": "",
+          "link": "https://ria.ru/20261220/ii-2139807341.html",
+          "source": "РИА Новости",
+          "type": "site",
+          "sourceUrl": "https://ria.ru/export/rss2/archive/index.xml",
+          "date": "2026-12-19T23:12:03.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "Как я искал свои изображения в чужих карточках на Wildberries",
+          "summary": "Я хотел узнать, где ещё на Wildberries встречаются изображения из наших карточек. В выгрузке с первых ста наших карточек было 1 039 изображений…",
+          "link": "https://habr.com/ru/articles/1122528/?utm_campaign=1122528&utm_source=habrahabr&utm_medium=rss",
+          "source": "Хабр · ИИ",
+          "type": "site",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "date": "2026-12-19T23:04:53.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "OpenAI выяснила, что её сотрудники не всегда понимают решения, которые принимает Codex",
+          "summary": "",
+          "link": "https://www.ixbt.com/news/2026/12/20/openai-vyiasnila-cto-ee-sotrudniki-ne-vsegda-ponimaiut-reseniia-kotorye-prinimaet-codex.html",
+          "source": "iXBT",
+          "type": "site",
+          "sourceUrl": "https://www.ixbt.com/export/news.rss",
+          "date": "2026-12-19T22:25:00.000Z",
+          "category": "misc"
+        },
+        {
           "title": "Почему в real‑time face swap лицо «плавает» и как я это чинил",
           "summary": "Я сделал бесплатную программу для Windows, которая в реальном времени меняет лицо на веб‑камере и отдаёт картинку в OBS Virtual Camera. Дальше её можно выбрать как обычную камеру в OBS, Discord, Telegram или Zoom…",
           "link": "https://habr.com/ru/articles/1122494/?utm_campaign=1122494&utm_source=habrahabr&utm_medium=rss",
@@ -972,16 +1012,6 @@
           "category": "misc"
         },
         {
-          "title": "Хакеры распространяли троян в тредах о Codex, Claude и Dota 2 на GitHub",
-          "summary": "В ветке об ошибке Dota 2 неизвестный предложил вставить в консоль Windows команду якобы для сброса настроек предмета",
-          "link": "https://tass.ru/ekonomika/28435591",
-          "source": "ТАСС",
-          "type": "site",
-          "sourceUrl": "https://tass.ru/rss/v2.xml",
-          "date": "2026-12-19T17:11:23.000Z",
-          "category": "misc"
-        },
-        {
           "title": "AI‑разработка. Пробуем повысить скорость и снизить когнитивную нагрузку на разработчика",
           "summary": "Hi! Нейросети научились писать код быстрее, чем мы успеваем его осмысливать. Spec‑Driven Development отчасти решает эту проблему, но что делать, когда уже сами спецификации становятся источником когнитивной нагрузки?…",
           "link": "https://habr.com/ru/articles/1122432/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122432",
@@ -1039,36 +1069,6 @@
           "type": "site",
           "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
           "date": "2026-12-19T16:20:38.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "Китай, США и РФ: кто выиграет гонку ИИ, демократия или тирания",
-          "summary": "Что, если гонку ИИ выиграет не тот, у кого больше чипов, а тот, кто способен исполнить совет машины, даже когда он бьёт по своим? Мы построили модель политической воли, борьбы группировок и экономики и сравнили…",
-          "link": "https://habr.com/ru/articles/1122402/?utm_campaign=1122402&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · ИИ",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-19T15:53:47.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "Отдал свой голосовой чат ИИ‑пентестеру на выходные. Он нашел 24 дыры",
-          "summary": "Летом я написал статью про свой голосовой чат Void с громким заголовком: «невозможно прослушать». Дошли руки проверить, насколько это правда, и я отдал его на растерзание агентской системе для пентеста…",
-          "link": "https://habr.com/ru/articles/1122282/?utm_campaign=1122282&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · ИИ",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-19T15:30:24.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "🛋️ Семейное фото, на которое все успелиСуббота, до Нового года меньше двух недель - и уже понятно, кто за общий",
-          "summary": "🛋️ Семейное фото, на которое все успелиСуббота, до Нового года меньше двух недель - и уже понятно, кто за общий стол не попадёт. Брат на вахте, дочка сдаёт сессию в другом городе, а бабушка за тысячу километров…",
-          "link": "https://t.me/chatgpt_try/386",
-          "source": "TryChatGPT.ru",
-          "type": "telegram",
-          "sourceUrl": "https://t.me/chatgpt_try",
-          "date": "2026-12-19T15:25:15.000Z",
           "category": "misc"
         }
       ]
