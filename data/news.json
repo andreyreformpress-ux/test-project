@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-20T00:26:16.390Z",
-  "updatedAtLocal": "20 декабря 2026 г. в 03:26",
+  "updatedAt": "2026-12-20T05:53:05.529Z",
+  "updatedAtLocal": "20 декабря 2026 г. в 08:53",
   "failedSources": [
     "Интерфакс"
   ],
   "staleTelegram": [],
-  "total": 103,
+  "total": 102,
   "categories": [
     {
       "id": "models",
@@ -39,16 +39,6 @@
           "type": "telegram",
           "sourceUrl": "https://t.me/gptpublic",
           "date": "2026-12-19T13:35:39.000Z",
-          "category": "models"
-        },
-        {
-          "title": "Поиск в Google без надоедливого ИИ: EFF выпустила расширение для Chrome, которое вырезает ИИ Gemini",
-          "summary": "",
-          "link": "https://www.ixbt.com/news/2026/12/19/poisk-v-google-bez-nadoedlivogo-ii-eff-vypustila-rassirenie-dlia-chrome-kotoroe-vyrezaet-ii-gemini.html",
-          "source": "iXBT",
-          "type": "site",
-          "sourceUrl": "https://www.ixbt.com/export/news.rss",
-          "date": "2026-12-19T11:36:00.000Z",
           "category": "models"
         },
         {
@@ -209,6 +199,16 @@
           "type": "telegram",
           "sourceUrl": "https://t.me/AI_Chad",
           "date": "2026-12-16T16:42:21.000Z",
+          "category": "models"
+        },
+        {
+          "title": "Google выпустила нейросеть-хакера — Gemini Titanium, конкурента GPT-6 Cyber 😠Модель специально обучили искать",
+          "summary": "Google выпустила нейросеть-хакера — Gemini Titanium, конкурента GPT-6 Cyber 😠Модель специально обучили искать уязвимости, писать эксплойты, анализировать вредоносы и латать дыры в софте…",
+          "link": "https://t.me/neuraldvig/12243",
+          "source": "Нейродвиж",
+          "type": "telegram",
+          "sourceUrl": "https://t.me/neuraldvig",
+          "date": "2026-12-16T16:12:19.000Z",
           "category": "models"
         }
       ]
@@ -520,16 +520,6 @@
       "label": "Регулирование",
       "items": [
         {
-          "title": "Инженер Google уволился и предупредил о рисках катастрофы из-за ИИ",
-          "summary": "Возможный инцидент из-за развития технологий может быть похож на аварию на Чернобыльской АЭС, так как \"спровоцирует мощную негативную реакцию и поспешное регулирование отрасли\", допустил Нил Нанда",
-          "link": "https://tass.ru/obschestvo/28435889",
-          "source": "ТАСС",
-          "type": "site",
-          "sourceUrl": "https://tass.ru/rss/v2.xml",
-          "date": "2026-12-19T22:58:48.000Z",
-          "category": "policy"
-        },
-        {
           "title": "ChatGPT вместо куратора: суд обязал владелицу московской онлайн-школы выплатить почти 100 тысяч рублей из-за замены наставника на ИИ",
           "summary": "У самой школы при этом не было лицензии.",
           "link": "https://vc.ru/legal/3336272-sud-obazal-onlajn-shkolu-vyplatit-za-zamenu-kurator-na-chatgpt?from=rss",
@@ -665,6 +655,26 @@
       "id": "applications",
       "label": "Применение и инструменты",
       "items": [
+        {
+          "title": "В \"Когнитив Пилоте\" назвали РФ лидером в мире по роботизированным системам с ИИ",
+          "summary": "Россия входит в тройку передовых стран в области развития систем искусственного интеллекта и обладает сильной математической школой, сообщила генеральный директор компании Ольга Ускова",
+          "link": "https://tass.ru/ekonomika/28436037",
+          "source": "ТАСС",
+          "type": "site",
+          "sourceUrl": "https://tass.ru/rss/v2.xml",
+          "date": "2026-12-20T04:07:12.000Z",
+          "category": "applications"
+        },
+        {
+          "title": "На Новогодней елке в Кремле впервые задействуют искусственный интеллект",
+          "summary": "ИИ будут использовать во время представления для создания объемных изображений на экране",
+          "link": "https://tass.ru/obschestvo/28435985",
+          "source": "ТАСС",
+          "type": "site",
+          "sourceUrl": "https://tass.ru/rss/v2.xml",
+          "date": "2026-12-20T02:58:34.000Z",
+          "category": "applications"
+        },
         {
           "title": "Как проверить, поможет ли GPT-6.3 Astra найти момент ошибки по звуку",
           "summary": "В записи экрана из баг-репорта слышен сигнал ошибки, но форма выглядит как обычно. Предлагаю проверить, поможет ли звуковая дорожка точнее определить, когда произошёл сбой. Читать далее",
@@ -844,26 +854,6 @@
           "sourceUrl": "https://habr.com/ru/rss/hubs/machine_learning/all/?fl=ru",
           "date": "2026-12-18T09:07:49.000Z",
           "category": "applications"
-        },
-        {
-          "title": "👨‍💻 Почему ИИ-агенты ускоряют одного разработчика, но не всю команду?Код, которые писали ранние ИИ-модели,",
-          "summary": "👨‍💻 Почему ИИ-агенты ускоряют одного разработчика, но не всю команду?Код, которые писали ранние ИИ-модели, разработчику почти всегда приходилось доводить вручную…",
-          "link": "https://t.me/hiaimedia/3986",
-          "source": "Hi, AI",
-          "type": "telegram",
-          "sourceUrl": "https://t.me/hiaimedia",
-          "date": "2026-12-18T08:00:12.000Z",
-          "category": "applications"
-        },
-        {
-          "title": "В «ЮMoney» появился виджет персональных ИИ-рекомендаций",
-          "summary": "Пользователям кошелька «ЮMoney» стал доступен виджет ИИ-рекомендаций — на сайте и веб-приложение (PWA). Он помогает...",
-          "link": "https://www.cnews.ru/news/line/2026-12-18_v_yumoney_poyavilsya_vidzhet",
-          "source": "CNews",
-          "type": "site",
-          "sourceUrl": "https://www.cnews.ru/inc/rss/news.xml",
-          "date": "2026-12-18T07:27:00.000Z",
-          "category": "applications"
         }
       ]
     },
@@ -871,6 +861,56 @@
       "id": "misc",
       "label": "Разное",
       "items": [
+        {
+          "title": "В АИРР заявили о возможности достижения технологического суверенитета в сфере ИИ",
+          "summary": "Для этого необходимы сами модели искусственного интеллекта, вычислительные мощности и оборудование, программная инфраструктура, данные и системы их хранения, а также кадры, отметил директор Ассоциации инновационных…",
+          "link": "https://tass.ru/obschestvo/28436151",
+          "source": "ТАСС",
+          "type": "site",
+          "sourceUrl": "https://tass.ru/rss/v2.xml",
+          "date": "2026-12-20T05:46:12.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "Убрал из топа новинок GitHub проекты с ИИ-тегами. Ответ на главный вопрос — 42%",
+          "summary": "ИИИИИИИИИИИИИИ. Понимаю, что вы от него устали, особенно под Новый год. Но давайте перед концом года выясним, насколько всё плохо на GitHub. И плохо ли вообще…",
+          "link": "https://habr.com/ru/articles/1122516/?utm_campaign=1122516&utm_source=habrahabr&utm_medium=rss",
+          "source": "Хабр · ИИ",
+          "type": "site",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "date": "2026-12-20T05:12:15.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "ИИ решил задачу, над которой математики бились десятилетиями. OpenAI заявила о доказательстве гипотезы Бёрча — Свиннертона-Дайера",
+          "summary": "",
+          "link": "https://www.ixbt.com/news/2026/12/20/ii-resil-zadacu-nad-kotoroi-matematiki-bilis-desiatiletiiami-openai-zaiavila-o-dokazatelstve-gipotezy-berca-svinnertona-daiera.html",
+          "source": "iXBT",
+          "type": "site",
+          "sourceUrl": "https://www.ixbt.com/export/news.rss",
+          "date": "2026-12-20T04:55:00.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "В АИРР назвали главную задачу внедрения ИИ в регионах",
+          "summary": "Это улучшение управленческих процессов, отметил директор Ассоциации инновационных регионов России Александр Смекалин",
+          "link": "https://tass.ru/obschestvo/28436057",
+          "source": "ТАСС",
+          "type": "site",
+          "sourceUrl": "https://tass.ru/rss/v2.xml",
+          "date": "2026-12-20T04:29:28.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "[Перевод] Учителя велели снова писать от руки, и я построил плоттер, который пишет моим почерком",
+          "summary": "Daniel Yordanov построил перьевой плоттер, который пишет на бумаге почерком своего создателя. Шрифтов в нём нет: нейросеть учится движениям пера, записанным с графического планшета, и каждый раз выводит буквы немного…",
+          "link": "https://habr.com/ru/articles/1122554/?utm_campaign=1122554&utm_source=habrahabr&utm_medium=rss",
+          "source": "Хабр · Машинное обучение",
+          "type": "site",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/machine_learning/all/?fl=ru",
+          "date": "2026-12-20T04:13:31.000Z",
+          "category": "misc"
+        },
         {
           "title": "Нужно ли дробить задачи для локальной модели? Ищем предел Qwen4 на RTX 3090",
           "summary": "Считается, что локальным моделям нельзя давать большие задачи: контекст маленький, внимание рассеивается, поэтому работу надо резать на мелкие кусочки и скармливать по одному…",
@@ -893,7 +933,7 @@
         },
         {
           "title": "Как я искал свои изображения в чужих карточках на Wildberries",
-          "summary": "Я хотел узнать, где ещё на Wildberries встречаются изображения из наших карточек. В выгрузке с первых ста наших карточек было 1 039 изображений…",
+          "summary": "В галерее другого продавца агент нашёл четыре слайда с теми же схемами и подписями, что и у нас. Один из них в нашей карточке стоял третьим, в найденной — четвёртым…",
           "link": "https://habr.com/ru/articles/1122528/?utm_campaign=1122528&utm_source=habrahabr&utm_medium=rss",
           "source": "Хабр · ИИ",
           "type": "site",
@@ -929,16 +969,6 @@
           "type": "site",
           "sourceUrl": "https://www.ixbt.com/export/news.rss",
           "date": "2026-12-19T20:34:00.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "Рождественская ярмарка в ФРГ заменила музыку на треки от ИИ из-за экономии",
-          "summary": "Решение позволило сэкономить €8 тыс. на авторских отчислениях",
-          "link": "https://tass.ru/obschestvo/28435745",
-          "source": "ТАСС",
-          "type": "site",
-          "sourceUrl": "https://tass.ru/rss/v2.xml",
-          "date": "2026-12-19T19:18:30.000Z",
           "category": "misc"
         },
         {
@@ -1012,16 +1042,6 @@
           "category": "misc"
         },
         {
-          "title": "AI‑разработка. Пробуем повысить скорость и снизить когнитивную нагрузку на разработчика",
-          "summary": "Hi! Нейросети научились писать код быстрее, чем мы успеваем его осмысливать. Spec‑Driven Development отчасти решает эту проблему, но что делать, когда уже сами спецификации становятся источником когнитивной нагрузки?…",
-          "link": "https://habr.com/ru/articles/1122432/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122432",
-          "source": "Хабр",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/all/all/?fl=ru",
-          "date": "2026-12-19T16:57:55.000Z",
-          "category": "misc"
-        },
-        {
           "title": "Локальный ИИ-сервер на V100. Собирание шишек",
           "summary": "История сборки домашнего ИИ-сервера на Tesla V100 и кросс-плате SXM2 с NVLink на четыре карты. В ходе поэтапной сборки и использования пришлось столкнуться с множеством проблем, здесь я расскажу о самых \"железных\" из…",
           "link": "https://habr.com/ru/articles/1122430/?utm_campaign=1122430&utm_source=habrahabr&utm_medium=rss",
@@ -1039,36 +1059,6 @@
           "type": "site",
           "sourceUrl": "https://habr.com/ru/rss/hubs/machine_learning/all/?fl=ru",
           "date": "2026-12-19T16:46:53.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "Python обучает, Rust решает: ML-сервис без Python в рантайме",
-          "summary": "Не так давно в одном телеграм-канале увидел дискуссию: можно ли использовать Rust в ML? Я был в недоумении — в машинном обучении почти всегда используют Python. Звучало как смелый эксперимент, и я решил проверить сам…",
-          "link": "https://habr.com/ru/articles/1122424/?utm_campaign=1122424&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · Машинное обучение",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/machine_learning/all/?fl=ru",
-          "date": "2026-12-19T16:35:15.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "⚡️ Telegram Premium ВЗЛЕТИТ в цене в РФ с 1 января 2027 года — юзерам рассылают уведомления о повышении стоимости",
-          "summary": "⚡️ Telegram Premium ВЗЛЕТИТ в цене в РФ с 1 января 2027 года — юзерам рассылают уведомления о повышении стоимости.Сейчас мессенджер предлагает закупиться премиумом на два года вперёд за 2990 рублей…",
-          "link": "https://t.me/AI_Chad/7963",
-          "source": "Chad GPT",
-          "type": "telegram",
-          "sourceUrl": "https://t.me/AI_Chad",
-          "date": "2026-12-19T16:32:12.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "Как мне сорвало башню от вайбкодинга",
-          "summary": "Последние 2 месяца уходящего 2026 года мне пришлось провести в командировках между Москвой и Мумбаем. Проект по поставке программного обеспечения для математического моделирования включает в себя обучение и ряд курсов –…",
-          "link": "https://habr.com/ru/articles/1122414/?utm_campaign=1122414&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · ИИ",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-19T16:20:38.000Z",
           "category": "misc"
         }
       ]
