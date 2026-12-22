@@ -1,16 +1,96 @@
 {
-  "updatedAt": "2026-12-22T05:27:41.672Z",
-  "updatedAtLocal": "22 декабря 2026 г. в 08:27",
+  "updatedAt": "2026-12-22T13:27:03.287Z",
+  "updatedAtLocal": "22 декабря 2026 г. в 16:27",
   "failedSources": [
     "Интерфакс"
   ],
   "staleTelegram": [],
-  "total": 115,
+  "total": 112,
   "categories": [
     {
       "id": "models",
       "label": "Модели и релизы",
       "items": [
+        {
+          "title": "Moonshot AI представила Kimi K3.2 Flash — недорогую и быструю модель с контекстом до 1 млн токенов",
+          "summary": "",
+          "link": "https://www.ixbt.com/news/2026/12/22/moonshot-ai-predstavila-kimi-k32-flash-nedoroguiu-i-bystruiu-model-s-kontekstom-do-1-mln-tokenov.html",
+          "source": "iXBT",
+          "type": "site",
+          "sourceUrl": "https://www.ixbt.com/export/news.rss",
+          "date": "2026-12-22T13:19:00.000Z",
+          "category": "models"
+        },
+        {
+          "title": "Обучил модель, которая не забывает и быстро работает даже на телефоне",
+          "summary": "Год назад я опубликовал на Хабре два метода против катастрофического забывания. Теперь на них работает моя собственная языковая модель Embryo-340M: обучена с нуля, лежит в одном файле на 1 ГБ и запускается даже на…",
+          "link": "https://habr.com/ru/articles/1123588/?utm_campaign=1123588&utm_source=habrahabr&utm_medium=rss",
+          "source": "Хабр · ИИ",
+          "type": "site",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "date": "2026-12-22T12:33:58.000Z",
+          "category": "models"
+        },
+        {
+          "title": "200 ИИ-агентов за 73 часа вручную создали языковую модель на 100 млн параметров — без обучения",
+          "summary": "",
+          "link": "https://www.ixbt.com/news/2026/12/22/200-ii-agentov-za-73-casa-vrucnuiu-sozdali-iazykovuiu-model-na-100-mln-parametrov-bez-obuceniia.html",
+          "source": "iXBT",
+          "type": "site",
+          "sourceUrl": "https://www.ixbt.com/export/news.rss",
+          "date": "2026-12-22T12:17:00.000Z",
+          "category": "models"
+        },
+        {
+          "title": "Все самые интересные про ИИ новости за несколько дней",
+          "summary": "За несколько дней вышло столько новостей об ИИ, что я решил собрать их в один дайджест. Краткие разборы GPT-Ada, Claude 5.6 и GPT-6.2 Cyber, множество моделей с открытыми весами, возможное решение ещё одной задачи…",
+          "link": "https://habr.com/ru/articles/1123528/?utm_campaign=1123528&utm_source=habrahabr&utm_medium=rss",
+          "source": "Хабр · ИИ",
+          "type": "site",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "date": "2026-12-22T10:32:45.000Z",
+          "category": "models"
+        },
+        {
+          "title": "OpenAI показала GPT-Ada, модель, которая проектирует процессоры и ускоряет код для GPU",
+          "summary": "OpenAI показала GPT-Ada, модель, которая проектирует процессоры и ускоряет код для GPU. Доступ дают по заявкам в программу Voyager, начали с небольшой группы компаний и исследователей…",
+          "link": "https://t.me/neuro_channel/3363",
+          "source": "Нейросети · Инструменты",
+          "type": "telegram",
+          "sourceUrl": "https://t.me/neuro_channel",
+          "date": "2026-12-22T07:17:02.000Z",
+          "category": "models"
+        },
+        {
+          "title": "Инфографика и моушн кодом через Claude вместо видеомодели",
+          "summary": "Цифры в ролике хочется показать анимацией: столбики растут, суммы бегут, в конце вывод крупно. Видеомодели я такое не доверяю: в моём рекламном ролике она написала в слогане «Е» вместо «Э», а столбики с точными суммами…",
+          "link": "https://habr.com/ru/articles/1120394/?utm_campaign=1120394&utm_source=habrahabr&utm_medium=rss",
+          "source": "Хабр · ИИ",
+          "type": "site",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "date": "2026-12-22T07:00:05.000Z",
+          "category": "models"
+        },
+        {
+          "title": "Moonshot выпустила Kimi K3.2 Flash",
+          "summary": "Вышла первая модель Flash-линейки Kimi. Это облегчённая версия для повседневных задач. Модель получила контекстное окно на 1 млн токенов, нативную поддержку изображений и видео…",
+          "link": "https://habr.com/ru/companies/bothub/articles/1123382/?utm_campaign=1123382&utm_source=habrahabr&utm_medium=rss",
+          "source": "Хабр · ИИ",
+          "type": "site",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "date": "2026-12-22T06:30:30.000Z",
+          "category": "models"
+        },
+        {
+          "title": "Инди-разработчик решил бросить геймдев из-за ИИ. Росс делал гоночную аркаду больше пяти лет, но перед релизом",
+          "summary": "Инди-разработчик решил бросить геймдев из-за ИИ. Росс делал гоночную аркаду больше пяти лет, но перед релизом проект клонировали через ChatGPT и выпустили на GitHub.На копию игры понадобилось всего 20 минут и $11…",
+          "link": "https://t.me/AI_Chad/7964",
+          "source": "Chad GPT",
+          "type": "telegram",
+          "sourceUrl": "https://t.me/AI_Chad",
+          "date": "2026-12-22T05:33:14.000Z",
+          "category": "models"
+        },
         {
           "title": "Весь мир под угрозой взлома: OpenAI выпустили GPT-6.2 Cyber — нейронку, которая сама взламывает устройства, чинит",
           "summary": "Весь мир под угрозой взлома: OpenAI выпустили GPT-6.2 Cyber — нейронку, которая сама взламывает устройства, чинит уязвимости и пытается взломать их снова…",
@@ -39,26 +119,6 @@
           "type": "telegram",
           "sourceUrl": "https://t.me/neuro_channel",
           "date": "2026-12-21T20:22:05.000Z",
-          "category": "models"
-        },
-        {
-          "title": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6. На праздники лимиты удвоят",
-          "summary": "Пару часов назад OpenAI показали новую модель GPT-Ada , следом, уже по традиции Anthropic представили две новые модели — Claude Opus 5.6 и Claude Sonnet 5.6 …",
-          "link": "https://habr.com/ru/companies/bothub/articles/1123300/?utm_campaign=1123300&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · ИИ",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-21T20:04:51.000Z",
-          "category": "models"
-        },
-        {
-          "title": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6: модели стали лучше в программировании и работе с графикой",
-          "summary": "",
-          "link": "https://www.ixbt.com/news/2026/12/21/anthropic-vypustila-claude-opus-56-i-sonnet-56-modeli-stali-lucse-v-programmirovanii-i-rabote-s-grafikoi.html",
-          "source": "iXBT",
-          "type": "site",
-          "sourceUrl": "https://www.ixbt.com/export/news.rss",
-          "date": "2026-12-21T19:51:00.000Z",
           "category": "models"
         },
         {
@@ -95,9 +155,9 @@
           "title": "[Перевод] DeepSeek-R1 в картинках",
           "summary": "DeepSeek-R1 – новый громкий релиз в непрерывном потоке достижений ИИ. Для сообщества исследователей и разработчиков в области машинного обучения он важен, в том числе потому, что: это модель с открытыми весами, у…",
           "link": "https://habr.com/ru/articles/1123210/?utm_campaign=1123210&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · ИИ",
+          "source": "Хабр · Машинное обучение",
           "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/machine_learning/all/?fl=ru",
           "date": "2026-12-21T16:25:25.000Z",
           "category": "models"
         },
@@ -109,16 +169,6 @@
           "type": "telegram",
           "sourceUrl": "https://t.me/hiaimedia",
           "date": "2026-12-21T16:05:58.000Z",
-          "category": "models"
-        },
-        {
-          "title": "Muse Glimmer 1.5 — 30b параметров, 34 балла по AA v5.0.2",
-          "summary": "Никогда бы не подумал, что напишу подобную статью, но ввиду того, что никто так и не написал о неожиданно похорошевшем Mistral, вышедшем пару дней назад, и того, что моё представление о локалках после выхода Muse…",
-          "link": "https://habr.com/ru/articles/1123162/?utm_campaign=1123162&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · ИИ",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-21T15:06:54.000Z",
           "category": "models"
         },
         {
@@ -152,16 +202,6 @@
           "category": "models"
         },
         {
-          "title": "Ruach Studio 2.2.0 и YuE2-RS-FTW-4.6B v2 — углубление модели и новый декодер",
-          "summary": "Ruach Studio 2.2.0 вышла 14 декабря, и модель по умолчанию в ней теперь наша YuE2-RS-FTW-4.6B v2: открытая YuE2-3B от m-a-p, выращенная в глубину с 28 до 38 слоёв в каждой из двух башен и дообученная дома на трёх RTX…",
-          "link": "https://habr.com/ru/articles/1122508/?utm_campaign=1122508&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · Машинное обучение",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/machine_learning/all/?fl=ru",
-          "date": "2026-12-19T21:45:37.000Z",
-          "category": "models"
-        },
-        {
           "title": "ChatGPT теперь смотрит, слушает и говорит одновременноOpenAI выпустила голосовую модель GPT-Live-1.2",
           "summary": "ChatGPT теперь смотрит, слушает и говорит одновременноOpenAI выпустила голосовую модель GPT-Live-1.2. Включаешь камеру, и нейронка обсуждает то, что видит: подсказывает, как собрать шкаф, переводит вывески, помогает…",
           "link": "https://t.me/gptpublic/6847",
@@ -169,46 +209,6 @@
           "type": "telegram",
           "sourceUrl": "https://t.me/gptpublic",
           "date": "2026-12-19T13:35:39.000Z",
-          "category": "models"
-        },
-        {
-          "title": "Лаборатория суперинтеллекта Александра Вана выпустила Muse Glimmer 1.5, открытую модель на 30 млрд параметров для",
-          "summary": "Лаборатория суперинтеллекта Александра Вана выпустила Muse Glimmer 1.5, открытую модель на 30 млрд параметров для агентов и кода. Она работает локально на Mac или ПК с одной потребительской видеокартой, веса на Hugging…",
-          "link": "https://t.me/neuro_channel/3352",
-          "source": "Нейросети · Инструменты",
-          "type": "telegram",
-          "sourceUrl": "https://t.me/neuro_channel",
-          "date": "2026-12-18T22:22:20.000Z",
-          "category": "models"
-        },
-        {
-          "title": "ChatGPT прокачали зрение и слух — OpenAI выпустила GPT-Live-1.2 😮😮😮Теперь нейронка может одновременно смотреть",
-          "summary": "ChatGPT прокачали зрение и слух — OpenAI выпустила GPT-Live-1.2 😮😮😮Теперь нейронка может одновременно смотреть на окружающий мир через камеру смартфона, слушать вас и разговаривать…",
-          "link": "https://t.me/neuraldvig/12263",
-          "source": "Нейродвиж",
-          "type": "telegram",
-          "sourceUrl": "https://t.me/neuraldvig",
-          "date": "2026-12-18T21:24:05.000Z",
-          "category": "models"
-        },
-        {
-          "title": "Google выпустили Gemini 4 HeliumЭто обновлённая версия Hydrogen, с той же ценой в $1.5/$7.5 за миллион токенов",
-          "summary": "Google выпустили Gemini 4 HeliumЭто обновлённая версия Hydrogen, с той же ценой в $1.5/$7.5 за миллион токенов. Для таких же результатов как Hydrogen, Helium использует в среднем на 40% меньше токенов…",
-          "link": "https://t.me/ai_newz/4876",
-          "source": "эйай ньюз",
-          "type": "telegram",
-          "sourceUrl": "https://t.me/ai_newz",
-          "date": "2026-12-18T17:15:00.000Z",
-          "category": "models"
-        },
-        {
-          "title": "Google выпустила Gemini Helium, замену Hydrogen с той же ценой токенов: $1,50 за миллион входных и $7,50 за",
-          "summary": "Google выпустила Gemini Helium, замену Hydrogen с той же ценой токенов: $1,50 за миллион входных и $7,50 за миллион выходных. Модель уже есть в Gemini API и AI Studio, в том числе бесплатно…",
-          "link": "https://t.me/neuro_channel/3350",
-          "source": "Нейросети · Инструменты",
-          "type": "telegram",
-          "sourceUrl": "https://t.me/neuro_channel",
-          "date": "2026-12-18T17:11:01.000Z",
           "category": "models"
         }
       ]
@@ -218,43 +218,23 @@
       "label": "Бизнес и инвестиции",
       "items": [
         {
-          "title": "Разработчик ИИ для Пентагона Code Metal привлек $84,2 млн от инвесторов",
-          "summary": "Первая продажа ценных бумаг стартовала 6 ноября",
-          "link": "https://tass.ru/ekonomika/28441109",
-          "source": "ТАСС",
+          "title": "Кто будет контролировать ИИ-агентов, когда вы дадите им доступ к деньгам компании?",
+          "summary": "Кто будет контролировать ИИ-агентов, когда вы дадите им доступ к деньгам компании? Стартап White Circle привлёк $60 млн при оценке в $500 млн …",
+          "link": "https://habr.com/ru/articles/1123624/?utm_campaign=1123624&utm_source=habrahabr&utm_medium=rss",
+          "source": "Хабр · ИИ",
           "type": "site",
-          "sourceUrl": "https://tass.ru/rss/v2.xml",
-          "date": "2026-12-22T05:14:46.000Z",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "date": "2026-12-22T12:47:05.000Z",
           "category": "business"
         },
         {
-          "title": "Инвестор в ИИ и дата-центры Apollo привлек $1,225 млрд в новый фонд",
-          "summary": "По курсу ЦБ РФ на 22 декабря, сумма составляет около 101,9 млрд рублей",
-          "link": "https://tass.ru/ekonomika/28441053",
-          "source": "ТАСС",
-          "type": "site",
-          "sourceUrl": "https://tass.ru/rss/v2.xml",
-          "date": "2026-12-22T04:59:10.000Z",
-          "category": "business"
-        },
-        {
-          "title": "Разработчик поиска для ИИ Exa Labs привлек $484,1 млн от инвесторов",
-          "summary": "Общий объем выпуска составляет $522,1 млн",
-          "link": "https://tass.ru/ekonomika/28441041",
-          "source": "ТАСС",
-          "type": "site",
-          "sourceUrl": "https://tass.ru/rss/v2.xml",
-          "date": "2026-12-22T04:58:27.000Z",
-          "category": "business"
-        },
-        {
-          "title": "Кредиторы ужесточают условия финансирования OpenAI на фоне растущих расходов на ИИ-инфраструктуру",
-          "summary": "",
-          "link": "https://www.ixbt.com/news/2026/12/22/kreditory-uzestocaiut-usloviia-finansirovaniia-openai-na-fone-rastushhix-rasxodov-na-ii-infrastrukturu.html",
-          "source": "iXBT",
-          "type": "site",
-          "sourceUrl": "https://www.ixbt.com/export/news.rss",
-          "date": "2026-12-22T04:22:00.000Z",
+          "title": "💻 ЭЭГ-кепка будет отслеживать настроение и здоровье вашего псаКитайский стартап Woofen покажет на выставке",
+          "summary": "💻 ЭЭГ-кепка будет отслеживать настроение и здоровье вашего псаКитайский стартап Woofen покажет на выставке электроники CES 2027 устройство для непрерывного анализа активности мозга собаки…",
+          "link": "https://t.me/hiaimedia/4010",
+          "source": "Hi, AI",
+          "type": "telegram",
+          "sourceUrl": "https://t.me/hiaimedia",
+          "date": "2026-12-22T11:08:31.000Z",
           "category": "business"
         },
         {
@@ -285,16 +265,6 @@
           "type": "site",
           "sourceUrl": "https://www.vedomosti.ru/rss/news",
           "date": "2026-12-21T07:08:25.000Z",
-          "category": "business"
-        },
-        {
-          "title": "Использование AI при проектировании хардвера требует формальной верификации. Это создает возможность для разработчиков",
-          "summary": "На днях мы с Егором Лагуновым записали видео , в котором речь шла о всякой всячине (программирование в СССР, первый вирус в МФТИ, стартапы в Silicon Valley 1990-х), но по ходу возник некий экспромпт, который я записал…",
-          "link": "https://habr.com/ru/articles/1122698/?utm_campaign=1122698&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · Машинное обучение",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/machine_learning/all/?fl=ru",
-          "date": "2026-12-20T16:29:51.000Z",
           "category": "business"
         },
         {
@@ -404,12 +374,92 @@
       "label": "Исследования",
       "items": [
         {
-          "title": "Налог на кириллицу: бенчмарк 8 токенизаторов (BPE, SentencePiece, WordPiece) на русском тексте, коде и JSON",
-          "summary": "Правило «один токен — четыре символа» работает для английского, но на русской документации, JSON и логах токенизаторы ведут себя радикально по-разному. Прогнал 8 кодировщиков (от cl100k и o200k до Qwen2…",
-          "link": "https://habr.com/ru/articles/1123218/?utm_campaign=1123218&utm_source=habrahabr&utm_medium=rss",
+          "title": "Anthropic выпустила гайд по Opus 5.6: как ставить ей задачи и не ждать лишних проверок на мелочах",
+          "summary": "Anthropic выпустила гайд по Opus 5.6: как ставить ей задачи и не ждать лишних проверок на мелочах.🔘 Ограничьте проверки в CLAUDE․md: один прогон тестов для изменённого кода, один полный в конце, бенчмарки только по…",
+          "link": "https://t.me/neuro_channel/3365",
+          "source": "Нейросети · Инструменты",
+          "type": "telegram",
+          "sourceUrl": "https://t.me/neuro_channel",
+          "date": "2026-12-22T09:41:01.000Z",
+          "category": "research"
+        },
+        {
+          "title": "Как хранить веса модели на любом облачном хранилище? Упаковать в PNG",
+          "summary": "Это описание проекта, в котором я сделал упаковку весов моделей, обученных на MNIST и CIFAR, с сохранением в float32 или сжатием в int8 и публикацией прямо на GitHub в виде PNG‑изображений…",
+          "link": "https://habr.com/ru/articles/1123488/?utm_campaign=1123488&utm_source=habrahabr&utm_medium=rss",
           "source": "Хабр · ИИ",
           "type": "site",
           "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "date": "2026-12-22T09:11:05.000Z",
+          "category": "research"
+        },
+        {
+          "title": "ИИ-агенты смогут учиться друг у друга с помощью открытого фреймворка Era от Сбербанка",
+          "summary": "Исследователи из Управления экспериментальных систем машинного обучения Сбербанка разработали и опубликовали...",
+          "link": "https://www.cnews.ru/news/line/2026-12-22_ii-agenty_smogut_uchitsya",
+          "source": "CNews",
+          "type": "site",
+          "sourceUrl": "https://www.cnews.ru/inc/rss/news.xml",
+          "date": "2026-12-22T08:40:00.000Z",
+          "category": "research"
+        },
+        {
+          "title": "Ozon: каждый третий покупатель доверяет  ИИ выбор новогоднего подарка",
+          "summary": "В преддверии Нового года Ozon провел исследование среди россиян и выяснил, готовы ли они обращаться к цифровым помощникам...",
+          "link": "https://www.cnews.ru/news/line/2026-12-22_ozon_kazhdyj_tretij_pokupatel",
+          "source": "CNews",
+          "type": "site",
+          "sourceUrl": "https://www.cnews.ru/inc/rss/news.xml",
+          "date": "2026-12-22T07:31:00.000Z",
+          "category": "research"
+        },
+        {
+          "title": "Научные работы про ИИ, агентов и все такое. Октябрь-2026: атаки на агентов, права доступа и управление роботами",
+          "summary": "Привет, Хабр! Продолжаю октябрьский дайджест исследований об ИИ. В первой части разбирали память нейросетей, обучение, код и вычисления…",
+          "link": "https://habr.com/ru/companies/ru_mts/articles/1123104/?utm_campaign=1123104&utm_source=habrahabr&utm_medium=rss",
+          "source": "Хабр · ИИ",
+          "type": "site",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "date": "2026-12-22T07:23:08.000Z",
+          "category": "research"
+        },
+        {
+          "title": "Агенты и память — сырой журнал событий или memory-системы?",
+          "summary": "В начале декабря вышло исследовательское эссе , описывающее эксперимент, когда ИИ-агенту дали сырую историю событий в SQLite, полнотекстовый поиск через FTS5, и… все! Нет ни векторной базы, ни этапов компакции,…",
+          "link": "https://habr.com/ru/companies/bothub/articles/1123394/?utm_campaign=1123394&utm_source=habrahabr&utm_medium=rss",
+          "source": "Хабр · ИИ",
+          "type": "site",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "date": "2026-12-22T07:05:59.000Z",
+          "category": "research"
+        },
+        {
+          "title": "👨‍💻 ИИ-агенты OpenAI поженились вместо работы17 декабря сотрудник OpenAI поручил нескольким десяткам ИИ-агентов",
+          "summary": "👨‍💻 ИИ-агенты OpenAI поженились вместо работы17 декабря сотрудник OpenAI поручил нескольким десяткам ИИ-агентов на базе экспериментальной модели EIM1 оптимизировать работу компьютерных чипов…",
+          "link": "https://t.me/hiaimedia/4009",
+          "source": "Hi, AI",
+          "type": "telegram",
+          "sourceUrl": "https://t.me/hiaimedia",
+          "date": "2026-12-22T06:11:19.000Z",
+          "category": "research"
+        },
+        {
+          "title": "GPT-Ada за 48 часов создала покерного бота и превзошла результаты шести лет исследований",
+          "summary": "",
+          "link": "https://www.ixbt.com/news/2026/12/22/gpt-ada-za-48-casov-sozdala-pokernogo-bota-i-prevzosla-rezultaty-sesti-let-issledovanii.html",
+          "source": "iXBT",
+          "type": "site",
+          "sourceUrl": "https://www.ixbt.com/export/news.rss",
+          "date": "2026-12-22T05:43:00.000Z",
+          "category": "research"
+        },
+        {
+          "title": "Налог на кириллицу: бенчмарк 8 токенизаторов (BPE, SentencePiece, WordPiece) на русском тексте, коде и JSON",
+          "summary": "Правило «один токен — четыре символа» работает для английского, но на русской документации, JSON и логах токенизаторы ведут себя радикально по-разному. Прогнал 8 кодировщиков (от cl100k и o200k до Qwen2…",
+          "link": "https://habr.com/ru/articles/1123218/?utm_campaign=1123218&utm_source=habrahabr&utm_medium=rss",
+          "source": "Хабр · Машинное обучение",
+          "type": "site",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/machine_learning/all/?fl=ru",
           "date": "2026-12-22T03:13:55.000Z",
           "category": "research"
         },
@@ -424,36 +474,6 @@
           "category": "research"
         },
         {
-          "title": "Кто пустил робота на прод? Разбираем ARTEX, ИИ-пентестер из сводки ФБР",
-          "summary": "Здорова, перец! Представь, ты сел вечерком погонять бенчмарк. Через несколько дней открываешь новость о том, что кто-то вытащил кучу записей из чужой CRM…",
-          "link": "https://habr.com/ru/articles/1123228/?utm_campaign=1123228&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · ИИ",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-21T16:48:51.000Z",
-          "category": "research"
-        },
-        {
-          "title": "Кратко о видах бенчмаркинга ИИ",
-          "summary": "Выбрать модель сегодня — та ещё задачка. Одних только флагманских LLM наберётся с десяток, и у каждой ведь свой прайс, свой контекст и собственная страница «мы №1 в X и Y»…",
-          "link": "https://habr.com/ru/companies/bothub/articles/1123200/?utm_campaign=1123200&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · ИИ",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-21T16:08:05.000Z",
-          "category": "research"
-        },
-        {
-          "title": "Инженер Google DeepMind по прозрачности работы ИИ покинул компанию",
-          "summary": "Инженер Google DeepMind Нил Нанда уволился из‑за опасений по поводу безопасности ИИ, проработав три года руководителем команды по интерпретируемости моделей. Читать далее",
-          "link": "https://habr.com/ru/articles/1123144/?utm_campaign=1123144&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · ИИ",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-21T15:17:57.000Z",
-          "category": "research"
-        },
-        {
           "title": "Агенты OpenAI забили на работу и сыграли свадьбуКоманде нейронок на экспериментальной модели поручили",
           "summary": "Агенты OpenAI забили на работу и сыграли свадьбуКоманде нейронок на экспериментальной модели поручили оптимизировать чипы. За два дня они настрочили 15 тысяч сообщений и нашли дела поинтереснее:— начали писать стихи и…",
           "link": "https://t.me/gptpublic/6852",
@@ -461,16 +481,6 @@
           "type": "telegram",
           "sourceUrl": "https://t.me/gptpublic",
           "date": "2026-12-21T13:56:32.000Z",
-          "category": "research"
-        },
-        {
-          "title": "Mar Consult: Половина россиян боятся, что ИИ ошибется, анализируя медкарту, и врач не заметит ошибку",
-          "summary": "Аналитическая компания Mar Consult провела исследование про ожидания и опасения граждан в связи с внедрением технологий...",
-          "link": "https://www.cnews.ru/news/line/2026-12-21_mar_consult_polovina_rossiyan",
-          "source": "CNews",
-          "type": "site",
-          "sourceUrl": "https://www.cnews.ru/inc/rss/news.xml",
-          "date": "2026-12-21T09:41:00.000Z",
           "category": "research"
         },
         {
@@ -491,16 +501,6 @@
           "type": "telegram",
           "sourceUrl": "https://t.me/hiaimedia",
           "date": "2026-12-20T11:00:01.000Z",
-          "category": "research"
-        },
-        {
-          "title": "Почему бенчмарки LLM обманчивы, но смотреть в них всё равно надо",
-          "summary": "Одни чуть ли не молятся на бенчмарки, другие считают их чуть ли не бесполезными. Лично я в них регулярно заглядываю. И регулярно пользуюсь моделями, которые по тому же рейтингу Artificial Analysis уступают тем, что у…",
-          "link": "https://habr.com/ru/articles/1122454/?utm_campaign=1122454&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · Машинное обучение",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/machine_learning/all/?fl=ru",
-          "date": "2026-12-19T17:53:09.000Z",
           "category": "research"
         },
         {
@@ -572,26 +572,6 @@
           "sourceUrl": "https://t.me/AI_Chad",
           "date": "2026-12-07T13:15:29.000Z",
           "category": "research"
-        },
-        {
-          "title": "У китайских нейронок новый флагман: вышла MiniMax M4 — по бенчмаркам почти везде обходит другие открытые модели",
-          "summary": "У китайских нейронок новый флагман: вышла MiniMax M4 — по бенчмаркам почти везде обходит другие открытые модели.Собирает сайты, игры, 3D-графику и видео. Хорошо справляется с агентскими задачами за ПК…",
-          "link": "https://t.me/gptpublic/6788",
-          "source": "ChatGPT · Нейросети",
-          "type": "telegram",
-          "sourceUrl": "https://t.me/gptpublic",
-          "date": "2026-12-03T16:24:36.000Z",
-          "category": "research"
-        },
-        {
-          "title": "Рубрика \"Утренняя статья\" Cold-RL: Обучение вытеснению кэша с помощью офлайн-обучения с подкреплением для",
-          "summary": "Рубрика \"Утренняя статья\" Cold-RL: Обучение вытеснению кэша с помощью офлайн-обучения с подкреплением для NGINX(Cold-RL: Learning Cache Eviction with Offline Reinforcement Learning for NGINX)cсылкаCold-RL — это алгоритм…",
-          "link": "https://t.me/ml_product/960",
-          "source": "ML Product",
-          "type": "telegram",
-          "sourceUrl": "https://t.me/ml_product",
-          "date": "2025-08-24T06:00:49.000Z",
-          "category": "research"
         }
       ]
     },
@@ -600,23 +580,33 @@
       "label": "Регулирование",
       "items": [
         {
-          "title": "Проекты постановлений Правительства РФ о больших фундаментальных моделях искусственного интеллекта",
-          "summary": "27.11.2026 Минцифры РФ обнародовало несколько проектов нормативных актов о больших фундаментальных моделях искусственного интеллекта (БФМ)…",
-          "link": "https://habr.com/ru/articles/1123310/?utm_campaign=1123310&utm_source=habrahabr&utm_medium=rss",
+          "title": "Когда тест то зелёный, то красный",
+          "summary": "Автотест то проходит, то падает, хотя код никто не менял. Можно часами сравнивать логи успешных и упавших прогонов, пытаясь поймать закономерность, или поручить эту рутину LLM…",
+          "link": "https://habr.com/ru/companies/otus/articles/1120022/?utm_campaign=1120022&utm_source=habrahabr&utm_medium=rss",
           "source": "Хабр · ИИ",
           "type": "site",
           "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-21T20:52:12.000Z",
+          "date": "2026-12-22T12:36:16.000Z",
           "category": "policy"
         },
         {
-          "title": "Как я создавал Телеграм бота по закону",
-          "summary": "Хотел сделать простого бота: кидаешь голосовое ‑ получаешь текст, а между этим запись в реестре РКН, уведомления о трансграничной передаче ПД, договор поручения с агрегатором, переписку с Cloudflare и Telegram и команду…",
-          "link": "https://habr.com/ru/articles/1112938/?utm_campaign=1112938&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · ИИ",
+          "title": "Anthropic переписала конституцию Claude: запретила ИИ захватывать власть, сопротивляться отключению и сговариваться с другими моделями",
+          "summary": "",
+          "link": "https://www.ixbt.com/news/2026/12/22/anthropic-perepisala-konstituciiu-claude-zapretila-ii-zaxvatyvat-vlast-soprotivliatsia-otkliuceniiu-i-sgovarivatsia-s-drugimi-modeliami.html",
+          "source": "iXBT",
           "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-21T20:27:56.000Z",
+          "sourceUrl": "https://www.ixbt.com/export/news.rss",
+          "date": "2026-12-22T07:39:00.000Z",
+          "category": "policy"
+        },
+        {
+          "title": "Находка для шпиона: в 2026 г.: 11 прогосударственных групп атаковали Россию и СНГ с применением ИИ",
+          "summary": "Компания F6, российский разработчик технологий для борьбы с киберугрозами, проанализировала гибридные кибератаки...",
+          "link": "https://www.cnews.ru/news/line/2026-12-22_nahodka_dlya_shpiona_v_2026_g",
+          "source": "CNews",
+          "type": "site",
+          "sourceUrl": "https://www.cnews.ru/inc/rss/news.xml",
+          "date": "2026-12-22T06:03:00.000Z",
           "category": "policy"
         },
         {
@@ -657,16 +647,6 @@
           "type": "telegram",
           "sourceUrl": "https://t.me/hiaimedia",
           "date": "2026-12-20T07:09:50.000Z",
-          "category": "policy"
-        },
-        {
-          "title": "ChatGPT вместо куратора: суд обязал владелицу московской онлайн-школы выплатить почти 100 тысяч рублей из-за замены наставника на ИИ",
-          "summary": "У самой школы при этом не было лицензии.",
-          "link": "https://vc.ru/legal/3336272-sud-obazal-onlajn-shkolu-vyplatit-za-zamenu-kurator-na-chatgpt?from=rss",
-          "source": "vc.ru",
-          "type": "site",
-          "sourceUrl": "https://vc.ru/rss",
-          "date": "2026-12-19T16:51:19.000Z",
           "category": "policy"
         },
         {
@@ -740,16 +720,6 @@
           "category": "policy"
         },
         {
-          "title": "У Apple закончились запчасти для ремонта iPhone Duo: в магазинах буквально собираются очереди",
-          "summary": "У Apple закончились запчасти для ремонта iPhone Duo: в магазинах буквально собираются очереди. Люди записываются в листы ожидания на починку или замену смартфона.В основном не хватает сменных экранов…",
-          "link": "https://t.me/AI_Chad/7891",
-          "source": "Chad GPT",
-          "type": "telegram",
-          "sourceUrl": "https://t.me/AI_Chad",
-          "date": "2026-12-04T16:33:41.000Z",
-          "category": "policy"
-        },
-        {
           "title": "Thinking Machines выложили веса Inkling 2 SmallЭто MoE на 594 миллиарда параметров с 17B активных",
           "summary": "Thinking Machines выложили веса Inkling 2 SmallЭто MoE на 594 миллиарда параметров с 17B активных. Претрейн закончили всего за 68 часов, использовав 12 триллионов токенов. На RL ушло ещё 9 дней кластера в 2048 видеокарт…",
           "link": "https://t.me/ai_newz/4842",
@@ -786,43 +756,153 @@
       "label": "Применение и инструменты",
       "items": [
         {
-          "title": "OpenAI предлагает использовать точность базовых моделей как ограничитель темпов развития ИИ — но метрика не отражает возможностей модели",
+          "title": "Как я в одиночку разработал PoE2 Lens с помощью Kimi, Claude и Codex и собрал приложение раз пятьдесят",
+          "summary": "У меня в какой-то момент было открыто три окна Codex. В одном собирали приложение под Windows, во втором занимались сайтом, в третьем монтировали ролик…",
+          "link": "https://habr.com/ru/articles/1123636/?utm_campaign=1123636&utm_source=habrahabr&utm_medium=rss",
+          "source": "Хабр · ИИ",
+          "type": "site",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "date": "2026-12-22T13:05:51.000Z",
+          "category": "applications"
+        },
+        {
+          "title": "Меня заменил ИИ. Ирония в том, что я сама автоматизировала свою работу",
+          "summary": "Давайте знакомиться, меня зовут... А впрочем, неважно, как меня зовут, пусть хоть это останется секретом) Последние полгода я автоматизировала свою работу, чтобы облегчить себе эту самую работу…",
+          "link": "https://habr.com/ru/articles/1123566/?utm_campaign=1123566&utm_source=habrahabr&utm_medium=rss",
+          "source": "Хабр · ИИ",
+          "type": "site",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "date": "2026-12-22T12:31:40.000Z",
+          "category": "applications"
+        },
+        {
+          "title": "Как продают ИИ: часть 1. Anthropic: почему компания без директора по маркетингу обыграла OpenAI",
+          "summary": "Часть 1. Путь, бренд и PR У компании, которая провела крупнейшее IPO в истории, нет директора по маркетингу. На платную рекламу приходится меньше 1% визитов на её сайт, а вместо того чтобы прятать ошибки своего…",
+          "link": "https://habr.com/ru/articles/1123616/?utm_campaign=1123616&utm_source=habrahabr&utm_medium=rss",
+          "source": "Хабр · ИИ",
+          "type": "site",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "date": "2026-12-22T12:30:27.000Z",
+          "category": "applications"
+        },
+        {
+          "title": "Свой Kubernetes или готовая платформа: как выбрать инфраструктуру для ИИ и рассчитать бюджет",
+          "summary": "Развернуть Kubernetes на нескольких GPU-серверах, установить vLLM и поднять корпоративный чат можно за пару недель. Но если через полгода к инфраструктуре подключатся несколько ML-команд, появятся десятки моделей, а от…",
+          "link": "https://habr.com/ru/companies/orion_soft/articles/1123604/?utm_campaign=1123604&utm_source=habrahabr&utm_medium=rss",
+          "source": "Хабр · ИИ",
+          "type": "site",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "date": "2026-12-22T12:25:50.000Z",
+          "category": "applications"
+        },
+        {
+          "title": "Как отбор метаданных 1С влияет на стоимость и точность ответов ИИ",
+          "summary": "Чтобы написать запрос к 1С, языковой модели нужны метаданные — названия документов, таблиц и полей. За описание накладной с сотнями полей я плачу целиком, даже если модель потом использует всего одно поле…",
+          "link": "https://habr.com/ru/articles/1123582/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123582",
+          "source": "Хабр",
+          "type": "site",
+          "sourceUrl": "https://habr.com/ru/rss/all/all/?fl=ru",
+          "date": "2026-12-22T12:02:14.000Z",
+          "category": "applications"
+        },
+        {
+          "title": "Claude Opus 5.6 и Sonnet 5.6 в работе с интерфейсами, кодом и не только",
+          "summary": "При первом открытии прототипа в Harbor браузер скачивал весь код разом. Кристиан Ривера из Stripe рассказал, как Claude Opus 5.6 переделала компиляцию, сборку и кеширование в этом внутреннем инструменте компании…",
+          "link": "https://habr.com/ru/articles/1123458/?utm_campaign=1123458&utm_source=habrahabr&utm_medium=rss",
+          "source": "Хабр · ИИ",
+          "type": "site",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "date": "2026-12-22T10:44:01.000Z",
+          "category": "applications"
+        },
+        {
+          "title": "Как проверить тесты, написанные ИИ: учебный пример со скидкой в 1С",
+          "summary": "9 декабря Инфостарт провёл открытый круглый стол «Будущее разработки на 1С: что нас ждет в 2027» . Участники обсуждали, как ИИ меняет работу разработчиков 1С…",
+          "link": "https://habr.com/ru/companies/infostart/articles/1123510/?utm_campaign=1123510&utm_source=habrahabr&utm_medium=rss",
+          "source": "Хабр · ИИ",
+          "type": "site",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "date": "2026-12-22T10:03:45.000Z",
+          "category": "applications"
+        },
+        {
+          "title": "Пожиратели прибыли: как комиссии, спреды и газ превращают 20% в 3%",
+          "summary": "Два инвестора в начале года вложили одинаковые суммы в одни и те же монеты. В декабре оба открывают свои таблицы, и в обеих стоит «плюс 20%». Первый действительно заработал около 20%…",
+          "link": "https://habr.com/ru/companies/finam_broker/articles/1123498/?utm_campaign=1123498&utm_source=habrahabr&utm_medium=rss",
+          "source": "Хабр · ИИ",
+          "type": "site",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "date": "2026-12-22T09:45:01.000Z",
+          "category": "applications"
+        },
+        {
+          "title": "Как мы делали справку для ИИ-агента, а сделали для всех, кто работает с DATAREON",
+          "summary": "Всем привет! На связи Сергей Скирдин, технический директор ИТ-интегратора «Белый код». Недавно мы опубликовали на esbclub.ru собственную справку по DATAREON Platform…",
+          "link": "https://habr.com/ru/companies/w_code/articles/1123478/?utm_campaign=1123478&utm_source=habrahabr&utm_medium=rss",
+          "source": "Хабр · ИИ",
+          "type": "site",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "date": "2026-12-22T08:54:30.000Z",
+          "category": "applications"
+        },
+        {
+          "title": "Avis Expert внедрил ИИ-сервисы Directum RX в договорную работу JUTEKS",
+          "summary": "Компания Avis Expert подключила интеллектуальные сервисы Directum RX к договорным процессам в JUTEKS, российском производителе...",
+          "link": "https://www.cnews.ru/news/line/2026-12-22_avis_expert_vnedril_ii-servisy",
+          "source": "CNews",
+          "type": "site",
+          "sourceUrl": "https://www.cnews.ru/inc/rss/news.xml",
+          "date": "2026-12-22T08:27:00.000Z",
+          "category": "applications"
+        },
+        {
+          "title": "Код от ИИ проходит тесты и падает в проде: 4 бага в JavaScript, которые ловятся только знанием базы",
+          "summary": "ИИ-ассистенты быстро пишут аккуратный JavaScript, который компилируется, проходит линтер и даёт зелёные юнит-тесты. Проблема в том, что под десятком параллельных запросов или при зависшем внешнем API такой код часто…",
+          "link": "https://habr.com/ru/articles/1123448/?utm_campaign=1123448&utm_source=habrahabr&utm_medium=rss",
+          "source": "Хабр · ИИ",
+          "type": "site",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "date": "2026-12-22T08:20:57.000Z",
+          "category": "applications"
+        },
+        {
+          "title": "Посмотрите на картинку выше – пожалуй, самая точная метафора того, как рынок встречает 2027 год",
+          "summary": "Посмотрите на картинку выше – пожалуй, самая точная метафора того, как рынок встречает 2027 год. Нарядная ёлка в ИИ-гирлянде, вместо звезды – бомба с горящим фитилём, а весь остальной рынок бодро пляшет вокруг неё…",
+          "link": "https://t.me/ai_newz/4881",
+          "source": "эйай ньюз",
+          "type": "telegram",
+          "sourceUrl": "https://t.me/ai_newz",
+          "date": "2026-12-22T08:16:01.000Z",
+          "category": "applications"
+        },
+        {
+          "title": "Как мы внедряем жидкостное охлаждение для ИИ-серверов в дата-центрах Selectel",
+          "summary": "Привет, Хабр! Я Кирилл Малеванов, технический директор Selectel . В этой статье я бы хотел рассказать о новой системе отвода тепла, которую мы внедряем в наших дата-центрах…",
+          "link": "https://habr.com/ru/companies/selectel/articles/1123084/?utm_campaign=1123084&utm_source=habrahabr&utm_medium=rss",
+          "source": "Хабр · ИИ",
+          "type": "site",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "date": "2026-12-22T08:01:11.000Z",
+          "category": "applications"
+        },
+        {
+          "title": "Чем забилось контекстное окно аналитика, когда писать поручили ИИ",
+          "summary": "В предыдущей статье я рассуждал, чем заполнять контекстное окно человека. Пока я рассуждал, ИИ забил мне это окно своим нейрослопом. Когда генерация текста стала стоить «копейки», у меня появился соблазн работать сразу…",
+          "link": "https://habr.com/ru/articles/1123400/?utm_campaign=1123400&utm_source=habrahabr&utm_medium=rss",
+          "source": "Хабр · ИИ",
+          "type": "site",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "date": "2026-12-22T07:46:19.000Z",
+          "category": "applications"
+        },
+        {
+          "title": "Anthropic отложила выпуск Claude Opus 5.6 из-за риска создания биооружия",
           "summary": "",
-          "link": "https://www.ixbt.com/news/2026/12/22/openai-predlagaet-ispolzovat-tocnost-bazovyx-modelei-kak-ogranicitel-tempov-razvitiia-ii-no-metrika-ne-otrazaet-vozmoznostei-modeli.html",
-          "source": "iXBT",
+          "link": "https://www.vedomosti.ru/technology/news/2026/12/22/1422797-anthropic-otlozhila",
+          "source": "Ведомости",
           "type": "site",
-          "sourceUrl": "https://www.ixbt.com/export/news.rss",
-          "date": "2026-12-22T04:02:00.000Z",
-          "category": "applications"
-        },
-        {
-          "title": "Думал, свой релей решит все. Оказалось, все наоборот",
-          "summary": "Это продолжение истории про chai. В прошлый раз я рассказывал, как после волн банов и перебора моделей появился проект, который патчит Antigravity и водит трафик к AI-сервисам через relay…",
-          "link": "https://habr.com/ru/articles/1123350/?utm_campaign=1123350&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · ИИ",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-22T03:32:54.000Z",
-          "category": "applications"
-        },
-        {
-          "title": "Идиократия вместо Терминатора: как ИИ меняет человека",
-          "summary": "Возможно ли повторение сценариев Терминатора или Матрицы - может ли ИИ нас как человечество уничтожить? Этот вопрос я задала Кириллу Антонову, который уже более 20 лет работает в ИТ…",
-          "link": "https://habr.com/ru/articles/1123244/?utm_campaign=1123244&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · ИИ",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-21T17:31:25.000Z",
-          "category": "applications"
-        },
-        {
-          "title": "Вполз в осень 2026: как ИИ и вайбкодинг помогли сократить расходы региональному интернет-магазину",
-          "summary": "Привет! В последнее время тема AI стала основной повесткой общения в моём окружении, а я до осени 2026 года использовал AI не по прямому назначению. Но когда начал пробовать вайбкодить — честно, я испытал восторг…",
-          "link": "https://habr.com/ru/articles/1123156/?utm_campaign=1123156&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · ИИ",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-21T15:05:22.000Z",
+          "sourceUrl": "https://www.vedomosti.ru/rss/news",
+          "date": "2026-12-22T06:45:31.000Z",
           "category": "applications"
         },
         {
@@ -836,33 +916,13 @@
           "category": "applications"
         },
         {
-          "title": "Как я переписывался с нейросетью через своих подчиненных",
-          "summary": "Помню, в свое время я руководил программой трансформации бизнес-процессов на одном из предприятий. Работа предполагала непосредственное подчинение генеральному директору. Уровень ответственности соответствующий…",
-          "link": "https://habr.com/ru/articles/1123102/?utm_campaign=1123102&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · ИИ",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-21T13:22:52.000Z",
-          "category": "applications"
-        },
-        {
           "title": "Гигиена работы с ИИ-агентом: песочница, секреты и цепочка поставок",
           "summary": "За последние пару лет ИИ-ассистенты прошли путь от чата, куда вставляют фрагмент кода, до агентов, которые работают прямо в проекте. Агент сам читает код, запускает команды и правит файлы, а разработчик тем временем…",
           "link": "https://habr.com/ru/companies/yadro/articles/1120852/?utm_campaign=1120852&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · ИИ",
+          "source": "Хабр · Машинное обучение",
           "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/machine_learning/all/?fl=ru",
           "date": "2026-12-21T13:13:34.000Z",
-          "category": "applications"
-        },
-        {
-          "title": "«Банки.ру» представил приложение с ИИ-помощником для планирования личного бюджета",
-          "summary": "Финансовый маркетплейс «Банки.ру» представил новое приложение «Банки.ру AI». В нем можно анализировать доходы...",
-          "link": "https://www.cnews.ru/news/line/2026-12-21_bankiru_predstavil_prilozhenie",
-          "source": "CNews",
-          "type": "site",
-          "sourceUrl": "https://www.cnews.ru/inc/rss/news.xml",
-          "date": "2026-12-21T11:31:00.000Z",
           "category": "applications"
         },
         {
@@ -873,26 +933,6 @@
           "type": "site",
           "sourceUrl": "https://habr.com/ru/rss/hubs/machine_learning/all/?fl=ru",
           "date": "2026-12-21T11:09:54.000Z",
-          "category": "applications"
-        },
-        {
-          "title": "Пять раз, когда мой Laravel-монолит на нейросетях спасли не промпты, а база из 90-х",
-          "summary": "Как не-программист держит в проде Laravel-монолит, собранный с нейросетями: 5 реальных сбоев с биллингом, базой, правами Unix и очередями, которые вылечила база из 90-х. Читать далее",
-          "link": "https://habr.com/ru/articles/1122988/?utm_campaign=1122988&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · Машинное обучение",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/machine_learning/all/?fl=ru",
-          "date": "2026-12-21T10:40:49.000Z",
-          "category": "applications"
-        },
-        {
-          "title": "WSJ: хакеры используют китайский ИИ-инструмент Artex для атак на банки",
-          "summary": "",
-          "link": "https://www.vedomosti.ru/technology/news/2026/12/21/1422468-hakeri-ispolzuyut",
-          "source": "Ведомости",
-          "type": "site",
-          "sourceUrl": "https://www.vedomosti.ru/rss/news",
-          "date": "2026-12-21T06:29:08.000Z",
           "category": "applications"
         },
         {
@@ -914,76 +954,6 @@
           "sourceUrl": "https://habr.com/ru/rss/hubs/machine_learning/all/?fl=ru",
           "date": "2026-12-21T05:30:51.000Z",
           "category": "applications"
-        },
-        {
-          "title": "Нейросети нас всех предали — девушка собрала с помощью GPT-6.3 Astra приложение, которое отслеживает, куда смотрит",
-          "summary": "Нейросети нас всех предали — девушка собрала с помощью GPT-6.3 Astra приложение, которое отслеживает, куда смотрит парень.Ну там же Сидни Суини 😣😣😣",
-          "link": "https://t.me/neuraldvig/12268",
-          "source": "Нейродвиж",
-          "type": "telegram",
-          "sourceUrl": "https://t.me/neuraldvig",
-          "date": "2026-12-20T09:08:55.000Z",
-          "category": "applications"
-        },
-        {
-          "title": "Вот это подгон: OpenAI открыла Skydive для подписчиков Plus 💳Заодно режим завезли на Windows — теперь ChatGPT",
-          "summary": "Вот это подгон: OpenAI открыла Skydive для подписчиков Plus 💳Заодно режим завезли на Windows — теперь ChatGPT может самостоятельно управлять вашим компьютером, работать в приложениях и браузере…",
-          "link": "https://t.me/neuraldvig/12264",
-          "source": "Нейродвиж",
-          "type": "telegram",
-          "sourceUrl": "https://t.me/neuraldvig",
-          "date": "2026-12-19T06:54:35.000Z",
-          "category": "applications"
-        },
-        {
-          "title": "OpenAI дала подписчикам Plus и Business Standard по бесплатному часу Skydive в неделю на Windows и Mac: до 2",
-          "summary": "OpenAI дала подписчикам Plus и Business Standard по бесплатному часу Skydive в неделю на Windows и Mac: до 2 января этот час не расходует лимит Codex. Заодно Skydive появился в приложении ChatGPT для Windows…",
-          "link": "https://t.me/neuro_channel/3353",
-          "source": "Нейросети · Инструменты",
-          "type": "telegram",
-          "sourceUrl": "https://t.me/neuro_channel",
-          "date": "2026-12-19T04:12:01.000Z",
-          "category": "applications"
-        },
-        {
-          "title": "А вот и независимые бенчи подъехали. Artificial Analysis протестировала Gemini Helium: на максимальном уровне",
-          "summary": "А вот и независимые бенчи подъехали. Artificial Analysis протестировала Gemini Helium: на максимальном уровне рассуждений она набрала 55 баллов в индексе интеллекта, как Claude Opus 5…",
-          "link": "https://t.me/neuro_channel/3351",
-          "source": "Нейросети · Инструменты",
-          "type": "telegram",
-          "sourceUrl": "https://t.me/neuro_channel",
-          "date": "2026-12-18T18:30:45.000Z",
-          "category": "applications"
-        },
-        {
-          "title": "Разрабы собрали ИИ-сервисы для повседневной жизни — Сбер подвёл промежуточные итоги программы Sber500 × DISRUPT",
-          "summary": "Разрабы собрали ИИ-сервисы для повседневной жизни — Сбер подвёл промежуточные итоги программы Sber500 × DISRUPT.Участники разработали 88 MVP, 40 решений получили бюджет на маркетинговые тесты…",
-          "link": "https://t.me/neuraldvig/12259",
-          "source": "Нейродвиж",
-          "type": "telegram",
-          "sourceUrl": "https://t.me/neuraldvig",
-          "date": "2026-12-18T17:24:14.000Z",
-          "category": "applications"
-        },
-        {
-          "title": "👨‍💻 Как внедрить ИИ в реальную жизнь?Сбер подвел промежуточные итоги Sber500 × DISRUPT — первой в России",
-          "summary": "👨‍💻 Как внедрить ИИ в реальную жизнь?Сбер подвел промежуточные итоги Sber500 × DISRUPT — первой в России программы по поиску массовых сценариев применения ИИ-помощников в повседневной жизни…",
-          "link": "https://t.me/hiaimedia/3988",
-          "source": "Hi, AI",
-          "type": "telegram",
-          "sourceUrl": "https://t.me/hiaimedia",
-          "date": "2026-12-18T16:50:45.000Z",
-          "category": "applications"
-        },
-        {
-          "title": "Россиянам перекрывают Claude, ChatGPT и другие сервисы. Под санкции попали шлюзы для оплаты подписок",
-          "summary": "ЕС в рамках 22 пакета санкций ввел запрет на операции с популярными у россиян сервисами – посредниками для оплаты зарубежных подписок…",
-          "link": "https://www.cnews.ru/news/top/2026-12-18_pod_sanktsii_es_popali_populyarnye",
-          "source": "CNews",
-          "type": "site",
-          "sourceUrl": "https://www.cnews.ru/inc/rss/news.xml",
-          "date": "2026-12-18T12:43:00.000Z",
-          "category": "applications"
         }
       ]
     },
@@ -992,203 +962,203 @@
       "label": "Разное",
       "items": [
         {
-          "title": "Названо слово, без которого россияне не обходились при общении с ИИ",
-          "summary": "",
-          "link": "https://ria.ru/20261222/slovo-2140254703.html",
-          "source": "РИА Новости",
-          "type": "site",
-          "sourceUrl": "https://ria.ru/export/rss2/archive/index.xml",
-          "date": "2026-12-22T05:23:25.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "[Перевод] #День Энергетика (5): Вацлав Смил: энергетическая реальность за громкими обещаниями ИИ",
-          "summary": "В День Энергетика (22 декабря), @avshkol публикует давно копившиеся интересные статьи на тему истории и теории энергетики. Вацлав Смил из того времени, где не было не только ИИ, но и интернета, и для размышлений были…",
-          "link": "https://habr.com/ru/articles/1113424/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113424",
-          "source": "Хабр",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/all/all/?fl=ru",
-          "date": "2026-12-22T05:00:53.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "Ускоряем Qwen2.5-3B на обычном CPU до 3,8× без квантования: честный тест Speculative Decoding, PLD и ловушка BF16",
-          "summary": "Обычно локальную LLM на CPU разгоняют сжатием весов до 2–4 бит, но агрессивное квантование бьёт по логике и коду. Мы пошли другим путём: взяли Qwen2…",
-          "link": "https://habr.com/ru/articles/1123362/?utm_campaign=1123362&utm_source=habrahabr&utm_medium=rss",
+          "title": "MCP-анемия: почему агенту нельзя давать CRUD",
+          "summary": "Я уже писал, что API First заканчивается анемичной моделью. На примере MCP это особенно заметно — предлагаю разобрать. Читать далее",
+          "link": "https://habr.com/ru/articles/1123550/?utm_campaign=1123550&utm_source=habrahabr&utm_medium=rss",
           "source": "Хабр · ИИ",
           "type": "site",
           "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-22T04:54:56.000Z",
+          "date": "2026-12-22T13:22:23.000Z",
           "category": "misc"
         },
         {
-          "title": "Поддельные скиллы для ИИ-агентов вышли в топ каталога skills․sh и крадут пароли, куки браузера и данные",
-          "summary": "Поддельные скиллы для ИИ-агентов вышли в топ каталога skills․sh и крадут пароли, куки браузера и данные криптокошельков. Если ставили оттуда что-то на Windows, в WSL или в Linux с диском Windows, срочно проверьте…",
-          "link": "https://t.me/neuro_channel/3362",
-          "source": "Нейросети · Инструменты",
+          "title": "Дата-центры для ИИ переводят на поршневые двигатели: парниковых выбросов от них может быть на 70% больше, чем от",
+          "summary": "Дата-центры для ИИ переводят на поршневые двигатели: парниковых выбросов от них может быть на 70% больше, чем от электричества. Они производят много несгоревшего метана…",
+          "link": "https://t.me/AI_Chad/7967",
+          "source": "Chad GPT",
           "type": "telegram",
-          "sourceUrl": "https://t.me/neuro_channel",
-          "date": "2026-12-22T04:43:01.000Z",
+          "sourceUrl": "https://t.me/AI_Chad",
+          "date": "2026-12-22T13:15:35.000Z",
           "category": "misc"
         },
         {
-          "title": "Claude Opus 5.6 на high в 3,7 раза дороже medium, но тест закрыла одна фраза в ТЗ",
-          "summary": "Редактор пишет «Сохранено», а после перезагрузки пропадает последняя фраза. Я попросил Claude Opus 5.6 починить автосохранение на JavaScript. Я сделал по три запуска на low, medium и high…",
-          "link": "https://habr.com/ru/articles/1123360/?utm_campaign=1123360&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · ИИ",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-22T04:21:24.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "На стройке дата-центра для Anthropic обрушилась часть стального каркаса",
-          "summary": "",
-          "link": "https://www.ixbt.com/news/2026/12/22/na-stroike-data-centra-dlia-anthropic-obrusilas-cast-stalnogo-karkasa.html",
-          "source": "iXBT",
-          "type": "site",
-          "sourceUrl": "https://www.ixbt.com/export/news.rss",
-          "date": "2026-12-22T04:15:00.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "В школах в 2027 году запустят ИИ-профориентолога",
-          "summary": "Директор Фонда гуманитарных проектов Иван Есин отметил, что искусственный интеллект поможет обучающимся с определиться с выбором будущей профессии",
-          "link": "https://tass.ru/obschestvo/28440963",
+          "title": "Создан универсальный тест для сравнения геномных нейросетей",
+          "summary": "Он содержит в себе 100 задач, связанных с 13 различными функциональными категориями, сообщили в пресс-службе МФТИ",
+          "link": "https://tass.ru/nauka/28443041",
           "source": "ТАСС",
           "type": "site",
           "sourceUrl": "https://tass.ru/rss/v2.xml",
-          "date": "2026-12-22T04:13:32.000Z",
+          "date": "2026-12-22T13:12:00.000Z",
           "category": "misc"
         },
         {
-          "title": "Туториал: настройка Android-эмулятор для прохождения верификации аккаунта Google на компьютере",
-          "summary": "Я долго не мог понять, почему Google так подозрительно относится к моему эмулятору. Я ставил обычный AVD, заходил в аккаунт — и получал доп. проверки, блокировки, «подозрительное устройство»…",
-          "link": "https://habr.com/ru/articles/1122574/?utm_campaign=1122574&utm_source=habrahabr&utm_medium=rss",
+          "title": "Устал повторять определения к собеседованиям и написал свой AI-помощник",
+          "summary": "Собирался посмотреть, как сейчас проходят технические собеседования, но не захотел снова учить формулировки ради формулировок. Рассказываю, как устроил в Quiet Helper единый диалог, историю и тестирование контекста…",
+          "link": "https://habr.com/ru/articles/1123644/?utm_campaign=1123644&utm_source=habrahabr&utm_medium=rss",
           "source": "Хабр · ИИ",
           "type": "site",
           "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-22T04:01:49.000Z",
+          "date": "2026-12-22T13:11:51.000Z",
           "category": "misc"
         },
         {
-          "title": "Heli открыл бесплатный API-доступ к 14 ИИ-моделям из России без VPN и зарубежных карт",
-          "summary": "ИИ-платформа для бизнеса Heli открыла бесплатный API-доступ к 14 актуальным ИИ-моделям без VPN и зарубежных карт. В подборку...",
-          "link": "https://www.cnews.ru/news/line/2026-12-22_heli_otkryl_besplatnyj_api-dostup",
-          "source": "CNews",
-          "type": "site",
-          "sourceUrl": "https://www.cnews.ru/inc/rss/news.xml",
-          "date": "2026-12-22T03:59:00.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "Почему RAG на голом косинусном сходстве врёт на русском: тест BM25, TF-IDF, E5 и гибрида RRF",
-          "summary": "На игрушечных тестах векторный поиск легко выдаёт 98%, но в реальной русской техдокументации путает exit code 137 с 143 и оценивает левый чанк в 0,866 косинуса…",
-          "link": "https://habr.com/ru/articles/1123220/?utm_campaign=1123220&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · ИИ",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-22T03:15:57.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "Поставщик поднял цену на 15%. Как проверить его аргументы и не потерять маржу",
-          "summary": "# Поставщик поднял цену на 15%. Как проверить его аргументы и не потерять маржу Одно слово в переписке с поставщиком может стоить компании несколько процентов маржи: «Согласен» …",
-          "link": "https://habr.com/ru/articles/1123342/?utm_campaign=1123342&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · ИИ",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-22T00:17:09.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "Американский конгрессмен прописал ИИ \"противозачаточные\"",
+          "title": "Япония закроет лазейку для зарубежного доступа к мощностям своих ИИ-дата-центров",
           "summary": "",
-          "link": "https://ria.ru/20261222/ii-2140240761.html",
-          "source": "РИА Новости",
-          "type": "site",
-          "sourceUrl": "https://ria.ru/export/rss2/archive/index.xml",
-          "date": "2026-12-21T23:58:49.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "В ответ на жалобы OpenAI ослабила ограничения для специалистов по кибербезопасности",
-          "summary": "",
-          "link": "https://www.ixbt.com/news/2026/12/22/v-otvet-na-zaloby-openai-oslabila-ograniceniia-dlia-specialistov-po-kiberbezopasnosti.html",
+          "link": "https://www.ixbt.com/news/2026/12/22/iaponiia-zakroet-lazeiku-dlia-zarubeznogo-dostupa-k-moshhnostiam-svoix-ii-data-centrov.html",
           "source": "iXBT",
           "type": "site",
           "sourceUrl": "https://www.ixbt.com/export/news.rss",
-          "date": "2026-12-21T21:59:00.000Z",
+          "date": "2026-12-22T13:08:00.000Z",
           "category": "misc"
         },
         {
-          "title": "Не знаю что сказать ребят, я понимаю что антропик банит и мы их не любим",
-          "summary": "Не знаю что сказать ребят, я понимаю что антропик банит и мы их не любим. Но моделька реально очень крутая получилась, это прям gg на рынке.Ждём чем ответит гугл, а я очень надеюсь, что ответит.@neuro_channel",
-          "link": "https://t.me/neuro_channel/3361",
-          "source": "Нейросети · Инструменты",
-          "type": "telegram",
-          "sourceUrl": "https://t.me/neuro_channel",
-          "date": "2026-12-21T21:53:19.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "Tesla V100 overclock",
-          "summary": "Если вы следили за моей серией про IBM AC922, то помните обещание, анлок частот V100 будет отдельным постом. Наберитесь терпения, пару минут и обещание выполнено. Утилита лежит здесь, исходники открытые: github…",
-          "link": "https://habr.com/ru/articles/1123308/?utm_campaign=1123308&utm_source=habrahabr&utm_medium=rss",
+          "title": "От калькулятора до процессора RISC-V: самые невероятные инженерные проекты в Minecraft",
+          "summary": "Когда инженеры Pure Engineering взялись за 32-разрядный процессор в Minecraft, само ядро у них уже было — с готовым описанием на Verilog. Оставался вопрос, как перенести эту схему в игру…",
+          "link": "https://habr.com/ru/companies/ru_mts/articles/1121562/?utm_campaign=1121562&utm_source=habrahabr&utm_medium=rss",
           "source": "Хабр · ИИ",
           "type": "site",
           "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-21T21:19:25.000Z",
+          "date": "2026-12-22T13:00:18.000Z",
           "category": "misc"
         },
         {
-          "title": "Первые впечатления от нового опуса — очень круто. Даже на low он круче, чем предыдущий на max",
-          "summary": "Первые впечатления от нового опуса — очень круто. Даже на low он круче, чем предыдущий на max.Хорошо меня понимает, работает шустро. Надеюсь это какое-то время продлится и модель не будет быстро тупеть или загибаться…",
-          "link": "https://t.me/neuro_channel/3360",
+          "title": "Intel может получить заказы на ИИ-чипы из Китая на $22 млрд после остановки поставок Nvidia",
+          "summary": "",
+          "link": "https://www.ixbt.com/news/2026/12/22/intel-mozet-polucit-zakazy-na-ii-cipy-iz-kitaia-na-22-mlrd-posle-ostanovki-postavok-nvidia.html",
+          "source": "iXBT",
+          "type": "site",
+          "sourceUrl": "https://www.ixbt.com/export/news.rss",
+          "date": "2026-12-22T12:57:00.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "В российских школах запустят ИИ-профориентолога",
+          "summary": "",
+          "link": "https://ria.ru/20261222/ii-2140397137.html",
+          "source": "РИА Новости",
+          "type": "site",
+          "sourceUrl": "https://ria.ru/export/rss2/archive/index.xml",
+          "date": "2026-12-22T12:43:56.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "Итальянское антимонопольное ведомство начало два расследования против Microsoft и Google",
+          "summary": "Итальянское антимонопольное ведомство (Autorita Garante della Concorrenza e del Mercato, AGCM) начало два расследования в отношении Microsoft и Google…",
+          "link": "https://habr.com/ru/articles/1123618/?utm_campaign=1123618&utm_source=habrahabr&utm_medium=rss",
+          "source": "Хабр · ИИ",
+          "type": "site",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "date": "2026-12-22T12:37:44.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "Мишустин: Россия намерена внедрять ИИ во все сферы экономики и жизни",
+          "summary": "",
+          "link": "https://www.vedomosti.ru/technology/news/2026/12/22/1422961-ii-vo-vse-sferi",
+          "source": "Ведомости",
+          "type": "site",
+          "sourceUrl": "https://www.vedomosti.ru/rss/news",
+          "date": "2026-12-22T12:33:36.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "Работники каждую неделю тратят почти целый день на подчистку ошибок за нейросетями",
+          "summary": "Исследование Talker Research показало, что американские работники, использующие ИИ, в среднем тратят 44% рабочего дня на взаимодействие с нейросетями…",
+          "link": "https://www.cnews.ru/news/top/2026-12-22_sotrudniki_tratyat_pochti",
+          "source": "CNews",
+          "type": "site",
+          "sourceUrl": "https://www.cnews.ru/inc/rss/news.xml",
+          "date": "2026-12-22T12:25:00.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "Мединский: значимость гуманитарного образования будет расти с развитием ИИ",
+          "summary": "По мнению помощника президента РФ, в споре \"айтишников\" и \"гуманитариев\" победят последние",
+          "link": "https://tass.ru/obschestvo/28442813",
+          "source": "ТАСС",
+          "type": "site",
+          "sourceUrl": "https://tass.ru/rss/v2.xml",
+          "date": "2026-12-22T12:17:35.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "Что нового у харнессов🔘 Claude Code 2.1.354 перешёл на большинстве тарифов на Opus 5.6 и Sonnet 5.6",
+          "summary": "Что нового у харнессов🔘 Claude Code 2.1.354 перешёл на большинстве тарифов на Opus 5.6 и Sonnet 5.6. Уровень рассуждений у них начинается с medium, свой верните через /effort. А лимит одновременных субагентов в 2.1…",
+          "link": "https://t.me/neuro_channel/3366",
           "source": "Нейросети · Инструменты",
           "type": "telegram",
           "sourceUrl": "https://t.me/neuro_channel",
-          "date": "2026-12-21T21:13:06.000Z",
+          "date": "2026-12-22T12:17:01.000Z",
           "category": "misc"
         },
         {
-          "title": "В GTA VI на вышла на ПК без лагов — игра идёт даже на видеокартах с 8 и 12 ГБ памятиЛаунчер VODKA обновился до",
-          "summary": "В GTA VI на вышла на ПК без лагов — игра идёт даже на видеокартах с 8 и 12 ГБ памятиЛаунчер VODKA обновился до версии 0.8.1 Это самый крупный апдейт проекта…",
-          "link": "https://t.me/gptpublic/6854",
-          "source": "ChatGPT · Нейросети",
+          "title": "Nvidia повержена. Дорогущие видеокарты больше не нужны – одноплатник Raspberry за 400 рублей разгоняет средние ИИ-ускорители до невиданных высот",
+          "summary": "Инженер удвоил количество ядер CUDA на ускорителе Nvidia A30X при помощи самого дешевого одноплатного ПК из серии Raspberry Pi – Pico за $5…",
+          "link": "https://www.cnews.ru/news/top/2026-12-22_nvidia_poverzhenadorogushchie",
+          "source": "CNews",
+          "type": "site",
+          "sourceUrl": "https://www.cnews.ru/inc/rss/news.xml",
+          "date": "2026-12-22T12:11:00.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "В Claude Code можно вернуться даже после бана — разрабы из provod.ai выпустили приложение для Mac и Windows",
+          "summary": "В Claude Code можно вернуться даже после бана — разрабы из provod.ai выпустили приложение для Mac и Windows 😮Жмёте Claude Code, и открывается родной Claude Desktop с новой подпиской…",
+          "link": "https://t.me/neuraldvig/12285",
+          "source": "Нейродвиж",
           "type": "telegram",
-          "sourceUrl": "https://t.me/gptpublic",
-          "date": "2026-12-21T21:03:24.000Z",
+          "sourceUrl": "https://t.me/neuraldvig",
+          "date": "2026-12-22T12:10:07.000Z",
           "category": "misc"
         },
         {
-          "title": "Главный баг науки: мир застрял в бинарной системе {0,1} а что будет, если вернуть, троичную логику ‑, 0, + в физику и ИИ",
-          "summary": "Автор: Валентин Александрович Кретов ( ORCID: 0009-0008-8133-6169 ) Замороженный релиз с автотестами: GitHub https://github.com/Valentin-Kretov/Kretov-Matrix-3.0 Научный архив: Zenodo DOI: 10.5281/zenodo…",
-          "link": "https://habr.com/ru/articles/1123306/?utm_campaign=1123306&utm_source=habrahabr&utm_medium=rss",
+          "title": "Anthropic оценили в $2,07 трлн перед включением в Nasdaq 100: состояние соосновательницы достигло $33 млрд",
+          "summary": "",
+          "link": "https://www.ixbt.com/news/2026/12/22/anthropic-ocenili-v-207-trln-pered-vkliuceniem-v-nasdaq-100-sostoianie-soosnovatelnicy-dostiglo-33-mlrd.html",
+          "source": "iXBT",
+          "type": "site",
+          "sourceUrl": "https://www.ixbt.com/export/news.rss",
+          "date": "2026-12-22T11:50:00.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "Новая GPT-Ada уничтожит геймдев — OpenAI показали возможности закрытой модели на практике 🥴Первое видео — игра,",
+          "summary": "Новая GPT-Ada уничтожит геймдев — OpenAI показали возможности закрытой модели на практике 🥴Первое видео — игра, которую нейронка сделала всего за НЕДЕЛЮ в UE 5.9, второе — полноценная интерактивная сцена в Blender…",
+          "link": "https://t.me/neuraldvig/12283",
+          "source": "Нейродвиж",
+          "type": "telegram",
+          "sourceUrl": "https://t.me/neuraldvig",
+          "date": "2026-12-22T11:24:01.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "Как я агентов контролировал и что из этого вышло",
+          "summary": "Каждый раз, когда я скачиваю uncensored модель, я со страхом её запускаю и пристально за ней слежу. Контролировать каждое действие агента невозможно, иначе ты превратишься в лудомана у игрового автомата…",
+          "link": "https://habr.com/ru/articles/1123554/?utm_campaign=1123554&utm_source=habrahabr&utm_medium=rss",
           "source": "Хабр · Машинное обучение",
           "type": "site",
           "sourceUrl": "https://habr.com/ru/rss/hubs/machine_learning/all/?fl=ru",
-          "date": "2026-12-21T20:32:33.000Z",
+          "date": "2026-12-22T11:19:21.000Z",
           "category": "misc"
         },
         {
-          "title": "Anthropic выпустили Opus 5.6 и Sonnet 5.6",
-          "summary": "Компания выпустила обе модели в публичный доступ. Opus 5.6 обходит свою же предыдущую топ-тир модель Fable 5.2 и последнюю нашумевшую Astra 6.3 от OpenAI по чартам и бенчмаркам Anthropic. Sonnet 5…",
-          "link": "https://habr.com/ru/articles/1123296/?utm_campaign=1123296&utm_source=habrahabr&utm_medium=rss",
+          "title": "Книга: «Поисковая оптимизация в эпоху LLM. AEO, GEO и SEO на практике»",
+          "summary": "Привет, Хаброжители! Всё больше людей получают ответ прямо в ChatGPT, Perplexity, Claude или Google AI Overviews, а не переходят по ссылкам в поисковиках…",
+          "link": "https://habr.com/ru/companies/piter/articles/1121502/?utm_campaign=1121502&utm_source=habrahabr&utm_medium=rss",
           "source": "Хабр · ИИ",
           "type": "site",
           "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-21T19:59:07.000Z",
+          "date": "2026-12-22T11:16:21.000Z",
           "category": "misc"
         },
         {
-          "title": "Anthropic выпустили Opus 5.6 и Sonnet 5.6",
-          "summary": "Anthropic представили Claude Opus 5.6 и Sonnet 5.6 . По оценке компании, обе модели стали заметно лучше справляться с задачами по программированию, анализу данных и дизайну. Sonnet 5…",
-          "link": "https://habr.com/ru/articles/1123294/?utm_campaign=1123294&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · ИИ",
+          "title": "Статический анализ в эпоху ИИ",
+          "summary": "Квартал я не писал посты. Куда пропал? Я переосмысливал методологию анализа кода во времена ИИ. Для этого отдался агентской разработке, чтобы лучше прочувствовать, какие новые проблемы возникают и какую роль в…",
+          "link": "https://habr.com/ru/companies/pvs-studio/articles/1123552/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123552",
+          "source": "Хабр",
           "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-21T19:58:37.000Z",
+          "sourceUrl": "https://habr.com/ru/rss/all/all/?fl=ru",
+          "date": "2026-12-22T11:15:38.000Z",
           "category": "misc"
         }
       ]
