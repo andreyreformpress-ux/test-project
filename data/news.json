@@ -1,11 +1,12 @@
 {
-  "updatedAt": "2026-12-31T00:18:44.587Z",
-  "updatedAtLocal": "31 декабря 2026 г. в 03:18",
+  "updatedAt": "2026-12-31T07:40:26.591Z",
+  "updatedAtLocal": "31 декабря 2026 г. в 10:40",
   "failedSources": [
+    "Naked Science",
     "Интерфакс"
   ],
   "staleTelegram": [],
-  "total": 103,
+  "total": 102,
   "categories": [
     {
       "id": "models",
@@ -530,16 +531,6 @@
       "label": "Регулирование",
       "items": [
         {
-          "title": "У Google украли код Gemini 4 Hydrogen и Carbon",
-          "summary": "Хакеры получили копии кода Gemini 4 Hydrogen и Gemini 4 Carbon , проникнув в облачную тестовую среду Google. Компания подтвердила инцидент и заявила, что уже заблокировала доступ к системе…",
-          "link": "https://habr.com/ru/companies/bothub/articles/1126940/?utm_campaign=1126940&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · ИИ",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-30T08:01:36.000Z",
-          "category": "policy"
-        },
-        {
           "title": "Личные файлы Дурова слили в сеть — хакеры из Anubis рассекретили 1 ТБ данных парижской юрфирмы, которая защищала в",
           "summary": "Личные файлы Дурова слили в сеть — хакеры из Anubis рассекретили 1 ТБ данных парижской юрфирмы, которая защищала в суде основателя Telegram.● Нейросети | DarkGPT BOT",
           "link": "https://t.me/AI_Chad/7990",
@@ -665,6 +656,36 @@
       "id": "applications",
       "label": "Применение и инструменты",
       "items": [
+        {
+          "title": "Speech-to-Speech: как я НЕ создал ИИ-Деда Мороза",
+          "summary": "В последнее время в ленте TikTok мне попадались ролики с голосовыми ИИ-агентами, которые в реальном времени общаются с людьми по телефону как настоящие люди…",
+          "link": "https://habr.com/ru/companies/timeweb/articles/1117590/?utm_campaign=1117590&utm_source=habrahabr&utm_medium=rss",
+          "source": "Хабр · ИИ",
+          "type": "site",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "date": "2026-12-31T06:06:24.000Z",
+          "category": "applications"
+        },
+        {
+          "title": "Настоящий автопилот для смартфона: голосовой помощник Gemini Live сможет сам открывать приложения на Android",
+          "summary": "",
+          "link": "https://www.ixbt.com/news/2026/12/31/nastoiashhii-avtopilot-dlia-smartfona-golosovoi-pomoshhnik-gemini-live-smozet-sam-otkryvat-prilozeniia-na-android.html",
+          "source": "iXBT",
+          "type": "site",
+          "sourceUrl": "https://www.ixbt.com/export/news.rss",
+          "date": "2026-12-31T05:45:00.000Z",
+          "category": "applications"
+        },
+        {
+          "title": "Эксперт Храмов рассказал, как долго длится перестройка работы под ИИ-агентов",
+          "summary": "На это может уйти до полугода, сообщил член-корреспондент РАН",
+          "link": "https://tass.ru/ekonomika/28469269",
+          "source": "ТАСС",
+          "type": "site",
+          "sourceUrl": "https://tass.ru/rss/v2.xml",
+          "date": "2026-12-31T05:31:15.000Z",
+          "category": "applications"
+        },
         {
           "title": "Как Silero научила Supertonic 3 говорить по-русски",
           "summary": "Привет, Хабр! Сегодня хочу рассказать о развитии нашего приложения SayFable. Мы уже опубликовали сборку 24 (бета в TestFlight), а в текущей статье хочу описать, что в приложении нового и почему вам это может быть…",
@@ -834,36 +855,6 @@
           "sourceUrl": "https://www.cnews.ru/inc/rss/news.xml",
           "date": "2026-12-29T14:36:00.000Z",
           "category": "applications"
-        },
-        {
-          "title": "🔥 Сбер выкатил обновленный ИИ для управления роботами — GreenVLA 2.0, который умеет координировать движения",
-          "summary": "🔥 Сбер выкатил обновленный ИИ для управления роботами — GreenVLA 2.0, который умеет координировать движения гуманоидов, планировать действия, запоминать расположение предметов и учиться на собственных ошибках…",
-          "link": "https://t.me/hiaimedia/4043",
-          "source": "Hi, AI",
-          "type": "telegram",
-          "sourceUrl": "https://t.me/hiaimedia",
-          "date": "2026-12-29T12:42:14.000Z",
-          "category": "applications"
-        },
-        {
-          "title": "Нейросеть переводит, человек думает: мой опыт работы над третьей книгой с помощью ИИ",
-          "summary": "Содержание: Как перевести книгу объёмом около 400 страниц, восстановить иллюстрации, пересчитать десятки таблиц и выполнить корректуру, не потратив на всё это несколько лишних месяцев? В работе над третьей книгой я…",
-          "link": "https://habr.com/ru/articles/1126224/?utm_campaign=1126224&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · Машинное обучение",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/machine_learning/all/?fl=ru",
-          "date": "2026-12-29T11:42:28.000Z",
-          "category": "applications"
-        },
-        {
-          "title": "[Перевод] HarnessTax: насколько важна среда исполнения для агентов программирования?",
-          "summary": "Почему одна и та же модель в Claude Code обходится вдвое дороже, чем в Pi? Выбирая ИИ-агента, мы привыкли сравнивать модели, их возможности и стоимость токенов…",
-          "link": "https://habr.com/ru/articles/1126618/?utm_campaign=1126618&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · Машинное обучение",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/machine_learning/all/?fl=ru",
-          "date": "2026-12-29T11:12:45.000Z",
-          "category": "applications"
         }
       ]
     },
@@ -871,6 +862,106 @@
       "id": "misc",
       "label": "Разное",
       "items": [
+        {
+          "title": "OpenEvals собрала на Hugging Face рейтинг квантов локальных моделей — их проверяют в агенте Pi на задачах по коду",
+          "summary": "OpenEvals собрала на Hugging Face рейтинг квантов локальных моделей — их проверяют в агенте Pi на задачах по коду и в терминале.У Muse Glimmer 1…",
+          "link": "https://t.me/neuro_channel/3400",
+          "source": "Нейросети · Инструменты",
+          "type": "telegram",
+          "sourceUrl": "https://t.me/neuro_channel",
+          "date": "2026-12-31T06:51:01.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "«Это я их отключил, а не они нас»: Илон Маск разнес The New York Times за статью о краже кода Anthropic для обучения Grok и раскрыл детали конфликта",
+          "summary": "",
+          "link": "https://www.ixbt.com/news/2026/12/31/eto-ia-ix-otkliucil-a-ne-oni-nas-ilon-mask-raznes-the-new-york-times-za-statiu-o-kraze-koda-anthropic-dlia-obuceniia-grok-i-raskryl-detali-konflikta.html",
+          "source": "iXBT",
+          "type": "site",
+          "sourceUrl": "https://www.ixbt.com/export/news.rss",
+          "date": "2026-12-31T06:49:00.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "✏️ Студенты подделывают историю правок документов, чтобы скрыть использование ИИПреподаватели начали проверять",
+          "summary": "✏️ Студенты подделывают историю правок документов, чтобы скрыть использование ИИПреподаватели начали проверять историю правок в Google Docs, чтобы понять, писал ли студент работу сам или просто вставил ИИ-текст…",
+          "link": "https://t.me/hiaimedia/4049",
+          "source": "Hi, AI",
+          "type": "telegram",
+          "sourceUrl": "https://t.me/hiaimedia",
+          "date": "2026-12-31T06:32:01.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "🎁 Конкурс: Новый год — новый яКем вы хотите стать в 2027 году? Чего хотите добиться? Покажите нам ваши мечты —",
+          "summary": "🎁 Конкурс: Новый год — новый яКем вы хотите стать в 2027 году? Чего хотите добиться? Покажите нам ваши мечты — себя в 2027-м, каким хотите быть.Наши кадры — доза вдохновения, а не строгая инструкция…",
+          "link": "https://t.me/hiaimedia/4048",
+          "source": "Hi, AI",
+          "type": "telegram",
+          "sourceUrl": "https://t.me/hiaimedia",
+          "date": "2026-12-31T05:26:42.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "Anthropic сообщила, что отразила попытки взлома своих систем",
+          "summary": "",
+          "link": "https://www.vedomosti.ru/technology/news/2026/12/31/1425387-anthropic-otrazila",
+          "source": "Ведомости",
+          "type": "site",
+          "sourceUrl": "https://www.vedomosti.ru/rss/news",
+          "date": "2026-12-31T04:56:59.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "МИД заявил об упрочении позиции России в международном сотрудничестве в сфере ИИ",
+          "summary": "По инициативе Москвы в ООН приняли резолюцию \"Поддержка функционирования Независимой международной научной группы по искусственному интеллекту и Глобального диалога по вопросам управления искусственным интеллектом\",…",
+          "link": "https://tass.ru/politika/28469237",
+          "source": "ТАСС",
+          "type": "site",
+          "sourceUrl": "https://tass.ru/rss/v2.xml",
+          "date": "2026-12-31T04:22:31.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "Илон Маск анонсировал ИИ Grok 5, который превосходит существующие передовые модели",
+          "summary": "",
+          "link": "https://www.ixbt.com/news/2026/12/31/ilon-mask-anonsiroval-ii-grok-5-kotoryi-prevosxodit-sushhestvuiushhie-peredovye-modeli.html",
+          "source": "iXBT",
+          "type": "site",
+          "sourceUrl": "https://www.ixbt.com/export/news.rss",
+          "date": "2026-12-31T02:29:00.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "Искусственный интеллект съедает рабочие места: число вакансий для выпускников в Британии рухнуло на 80%",
+          "summary": "",
+          "link": "https://www.ixbt.com/news/2026/12/31/iskusstvennyi-intellekt-sieedaet-rabocie-mesta-cislo-vakansii-dlia-vypusknikov-v-britanii-ruxnulo-na-80.html",
+          "source": "iXBT",
+          "type": "site",
+          "sourceUrl": "https://www.ixbt.com/export/news.rss",
+          "date": "2026-12-31T00:30:00.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "Broadcom готовит чудовищные ИИ-ускорители: 6000 мм² кремния, 12 стеков памяти HBM и потребление 3000 Вт",
+          "summary": "",
+          "link": "https://www.ixbt.com/news/2026/12/31/broadcom-gotovit-cudovishhnye-ii-uskoriteli-6000-mm2-kremniia-12-stekov-pamiati-hbm-i-i-potreblenie-3000-vt.html",
+          "source": "iXBT",
+          "type": "site",
+          "sourceUrl": "https://www.ixbt.com/export/news.rss",
+          "date": "2026-12-31T00:19:00.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "Вайбкодинг 2026: Итоги года",
+          "summary": "В августе я писал , как в одиночку делать то, что раньше требовало команды. А в декабре мой друг начал разрабатывать собственные проекты. Но дело в том, что до этого он вообще никогда не занимался программированием…",
+          "link": "https://habr.com/ru/articles/1127230/?utm_campaign=1127230&utm_source=habrahabr&utm_medium=rss",
+          "source": "Хабр · ИИ",
+          "type": "site",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "date": "2026-12-31T00:12:58.000Z",
+          "category": "misc"
+        },
         {
           "title": "Представлен ИИ-переводчик Pocketalk Z, который переводит на 34 языка без Wi-Fi, Bluetooth и мобильной связи",
           "summary": "",
@@ -889,16 +980,6 @@
           "type": "telegram",
           "sourceUrl": "https://t.me/neuro_channel",
           "date": "2026-12-30T18:53:06.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "СМИ: SpaceX тайно использовала Anthropic для улучшения своего чат-бота",
-          "summary": "",
-          "link": "https://ria.ru/20261230/inzhenery-2142621644.html",
-          "source": "РИА Новости",
-          "type": "site",
-          "sourceUrl": "https://ria.ru/export/rss2/archive/index.xml",
-          "date": "2026-12-30T18:50:17.000Z",
           "category": "misc"
         },
         {
@@ -979,96 +1060,6 @@
           "type": "site",
           "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
           "date": "2026-12-30T15:36:28.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "🐉 На драконе - ваш ребёнок. Осталось раскраситьЗавтра Новый год, а дальше - каникулы, когда «мне ску-у-учно»",
-          "summary": "🐉 На драконе - ваш ребёнок. Осталось раскраситьЗавтра Новый год, а дальше - каникулы, когда «мне ску-у-учно» звучит чаще, чем «с праздником».Раскраски у нас просят часто, и обычно с кем-нибудь из мультика…",
-          "link": "https://t.me/chatgpt_try/408",
-          "source": "TryChatGPT.ru",
-          "type": "telegram",
-          "sourceUrl": "https://t.me/chatgpt_try",
-          "date": "2026-12-30T15:35:16.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "🧡🧡🧡🧡🧡🧡🧡Планы на 1 января? Не выключать WINK❤️Встречаем финал «Тяжёлого люкса», смотрим премьеру",
-          "summary": "🧡🧡🧡🧡🧡🧡🧡Планы на 1 января? Не выключать WINK❤️Встречаем финал «Тяжёлого люкса», смотрим премьеру специального сезона «Ландышей. Целоваться не будем» и продолжаем киномарафон с фильмами и сериалами из новогодней…",
-          "link": "https://t.me/neuraldvig/12353",
-          "source": "Нейродвиж",
-          "type": "telegram",
-          "sourceUrl": "https://t.me/neuraldvig",
-          "date": "2026-12-30T15:03:12.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "НПФ «Будущее» сократил количество ручных операций на 62% благодаря ИИ",
-          "summary": "Внедрение технологий искусственного интеллекта (ИИ) в систему электронного документооборота (СЭД) позволило...",
-          "link": "https://www.cnews.ru/news/line/2026-12-30_npf_budushchee_sokratil_kolichestvo",
-          "source": "CNews",
-          "type": "site",
-          "sourceUrl": "https://www.cnews.ru/inc/rss/news.xml",
-          "date": "2026-12-30T14:20:00.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "Роутерами Netcraze теперь можно управлять через Алису, DeepSeek и других ИИ-агентов — компания запустила MCP-сервер",
-          "summary": "",
-          "link": "https://www.ixbt.com/news/2026/12/30/routerami-netcraze-teper-mozno-upravliat-cerez-alisu-deepseek-i-drugix-ii-agentov-kompaniia-zapustila-mcp-server.html",
-          "source": "iXBT",
-          "type": "site",
-          "sourceUrl": "https://www.ixbt.com/export/news.rss",
-          "date": "2026-12-30T14:03:00.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "Нейрослоп в коде. Угадайте, что написал человек, а что — агент",
-          "summary": "Тимлид AGIMA собрал восемь решений из реальных проектов на PHP: часть написали люди, часть — ИИ-агенты. Задача для читателя: по каждому примеру записать, что вы спросили бы на ревью, и угадать автора…",
-          "link": "https://habr.com/ru/companies/agima/articles/1127114/?utm_campaign=1127114&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · ИИ",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-30T14:01:20.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "В Claude обнаружили ещё 2 механизма слежения — Sift и Glistening Summit",
-          "summary": "",
-          "link": "https://www.ixbt.com/news/2026/12/30/v-claude-obnaruzili-eshhe-2-mexanizma-slezeniia-sift-i-glistening-summit.html",
-          "source": "iXBT",
-          "type": "site",
-          "sourceUrl": "https://www.ixbt.com/export/news.rss",
-          "date": "2026-12-30T13:37:00.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "Xiaomi представила универсальную нейросеть для роботов: более 200 задач с одним набором весов",
-          "summary": "",
-          "link": "https://www.ixbt.com/news/2026/12/30/xiaomi-predstavila-universalnuiu-neiroset-dlia-robotov-bolee-200-zadac-s-odnim-naborom-vesov.html",
-          "source": "iXBT",
-          "type": "site",
-          "sourceUrl": "https://www.ixbt.com/export/news.rss",
-          "date": "2026-12-30T13:25:00.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "Профессиональная деформация: как я выбирала фото для соцсетей с помощью LLM-as-a-Judge",
-          "summary": "Я всего лишь хотела выбрать пару удачных фоточек для соцсетей, а в итоге у меня получился мультиагентный пайплайн с независимой разметкой и расчётом Precision@3…",
-          "link": "https://habr.com/ru/companies/otus/articles/1123276/?utm_campaign=1123276&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · ИИ",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-30T13:11:41.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "💡 Новый Qwen Image 3.5 — лучше Nano Banana 3?Alibaba выпустила новый «ИИ-фотошоп» Qwen Image 3.5",
-          "summary": "💡 Новый Qwen Image 3.5 — лучше Nano Banana 3?Alibaba выпустила новый «ИИ-фотошоп» Qwen Image 3.5. Для китайских ИИ-редакторов картинок — это один из самых громких релизов за долгое время…",
-          "link": "https://t.me/hiaimedia/4047",
-          "source": "Hi, AI",
-          "type": "telegram",
-          "sourceUrl": "https://t.me/hiaimedia",
-          "date": "2026-12-30T13:11:01.000Z",
           "category": "misc"
         }
       ]
