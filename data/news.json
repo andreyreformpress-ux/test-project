@@ -1,16 +1,26 @@
 {
-  "updatedAt": "2026-12-31T21:44:47.537Z",
-  "updatedAtLocal": "01 января 2027 г. в 00:44",
+  "updatedAt": "2027-01-01T02:24:57.391Z",
+  "updatedAtLocal": "01 января 2027 г. в 05:24",
   "failedSources": [
     "Интерфакс"
   ],
   "staleTelegram": [],
-  "total": 102,
+  "total": 103,
   "categories": [
     {
       "id": "models",
       "label": "Модели и релизы",
       "items": [
+        {
+          "title": "SpaceX представила Grok 5 — одну из сильнейших моделей ИИ",
+          "summary": "",
+          "link": "https://www.ixbt.com/news/2027/01/01/spacex-predstavila-grok-5-odnu-iz-silneisix-modelei-ii.html",
+          "source": "iXBT",
+          "type": "site",
+          "sourceUrl": "https://www.ixbt.com/export/news.rss",
+          "date": "2027-01-01T00:40:00.000Z",
+          "category": "models"
+        },
         {
           "title": "Нейродайджест за декабрь (#139)С наступающим!🥳🎄LLM- GPT-Ada — первая модель закрытой программы OpenAI Voyager",
           "summary": "Нейродайджест за декабрь (#139)С наступающим!🥳🎄LLM- GPT-Ada — первая модель закрытой программы OpenAI Voyager.- Claude Opus 5.6 — Anthropic улучшила работу модели с 3D и визуальными задачами…",
@@ -199,16 +209,6 @@
           "type": "telegram",
           "sourceUrl": "https://t.me/neuro_channel",
           "date": "2026-12-23T05:47:01.000Z",
-          "category": "models"
-        },
-        {
-          "title": "Компания Subquadratic выпустила SubQ Savant 1.5, дешёвую модель для кода с контекстом на 4 млн токенов",
-          "summary": "Компания Subquadratic выпустила SubQ Savant 1.5, дешёвую модель для кода с контекстом на 4 млн токенов. В индексе кодинг-агентов Artificial Analysis она в связке с Claude Code набрала 51 балл, всего на балл меньше…",
-          "link": "https://t.me/neuro_channel/3367",
-          "source": "Нейросети · Инструменты",
-          "type": "telegram",
-          "sourceUrl": "https://t.me/neuro_channel",
-          "date": "2026-12-22T14:52:01.000Z",
           "category": "models"
         }
       ]
@@ -520,6 +520,16 @@
       "label": "Регулирование",
       "items": [
         {
+          "title": "Claude шпионил за пользователями — владельцы платных и бесплатных аккаунтов подали в суд",
+          "summary": "",
+          "link": "https://www.ixbt.com/news/2027/01/01/claude-spionil-za-polzovateliami-vladelcy-platnyx-i-besplatnyx-akkauntov-podali-v-sud.html",
+          "source": "iXBT",
+          "type": "site",
+          "sourceUrl": "https://www.ixbt.com/export/news.rss",
+          "date": "2026-12-31T23:54:00.000Z",
+          "category": "policy"
+        },
+        {
           "title": "Sony разрешила использовать персональные данные пользователей PlayStation для обучения ИИ",
           "summary": "",
           "link": "https://www.ixbt.com/news/2026/12/31/sony-razresila-ispolzovat-personalnye-dannye-polzovatelei-playstation-dlia-obuceniia-ii.html",
@@ -706,16 +716,6 @@
           "category": "applications"
         },
         {
-          "title": "Руками можно не трогать: нейросеть Google Gemini Live научится сама управлять приложениями на Android",
-          "summary": "",
-          "link": "https://www.ixbt.com/news/2026/12/31/nastoiashhii-avtopilot-dlia-smartfona-golosovoi-pomoshhnik-gemini-live-smozet-sam-otkryvat-prilozeniia-na-android.html",
-          "source": "iXBT",
-          "type": "site",
-          "sourceUrl": "https://www.ixbt.com/export/news.rss",
-          "date": "2026-12-31T05:45:00.000Z",
-          "category": "applications"
-        },
-        {
           "title": "Как Silero научила Supertonic 3 говорить по-русски",
           "summary": "Привет, Хабр! Сегодня хочу рассказать о развитии нашего приложения SayFable. Мы уже опубликовали сборку 24 (бета в TestFlight), а в текущей статье хочу описать, что в приложении нового и почему вам это может быть…",
           "link": "https://habr.com/ru/articles/1127224/?utm_campaign=1127224&utm_source=habrahabr&utm_medium=rss",
@@ -854,6 +854,16 @@
           "sourceUrl": "https://www.cnews.ru/inc/rss/news.xml",
           "date": "2026-12-29T14:36:00.000Z",
           "category": "applications"
+        },
+        {
+          "title": "🔥 Сбер выкатил обновленный ИИ для управления роботами — GreenVLA 2.0, который умеет координировать движения",
+          "summary": "🔥 Сбер выкатил обновленный ИИ для управления роботами — GreenVLA 2.0, который умеет координировать движения гуманоидов, планировать действия, запоминать расположение предметов и учиться на собственных ошибках…",
+          "link": "https://t.me/hiaimedia/4043",
+          "source": "Hi, AI",
+          "type": "telegram",
+          "sourceUrl": "https://t.me/hiaimedia",
+          "date": "2026-12-29T12:42:14.000Z",
+          "category": "applications"
         }
       ]
     },
@@ -861,6 +871,26 @@
       "id": "misc",
       "label": "Разное",
       "items": [
+        {
+          "title": "Xiaomi выпускает кондиционер каждые 6,5 секунды и проверяет каждое устройство с помощью ИИ — доля брака при первом контроле составляет всего 0,02%",
+          "summary": "",
+          "link": "https://www.ixbt.com/news/2027/01/01/xiaomi-vypuskaet-kondicioner-kazdye-65-sekundy-i-proveriaet-kazdoe-ustroistvo-s-pomoshhiu-ii-dolia-braka-pri-pervom-kontrole-sostavliaet-vsego-002.html",
+          "source": "iXBT",
+          "type": "site",
+          "sourceUrl": "https://www.ixbt.com/export/news.rss",
+          "date": "2026-12-31T23:43:00.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "Как я ускорил повторную обработку системного промпта и редактуру текста в llama.cpp на Android",
+          "summary": "В прошлой статье я разобрал базовую настройку llama.cpp на трёх устройствах с чипами Qualcomm: отключение OpenCL на Adreno, отказ от mmap при перепаковке весов и привязку потоков к быстрым ядрам…",
+          "link": "https://habr.com/ru/articles/1127350/?utm_campaign=1127350&utm_source=habrahabr&utm_medium=rss",
+          "source": "Хабр · ИИ",
+          "type": "site",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "date": "2026-12-31T21:45:08.000Z",
+          "category": "misc"
+        },
         {
           "title": "Бум нейросетей в России: итоги 2026 года от российской ИИ-платформы SpeShu.AI",
           "summary": "Рассказываем, что успели за восемь с половиной месяцев, откуда приходили люди и кому дарим искры на Новый год. Узнать больше о подарках 14 апреля 2026 года к нам пришёл первый клиент. К концу декабря у SpeShu…",
@@ -1039,26 +1069,6 @@
           "type": "telegram",
           "sourceUrl": "https://t.me/AI_Chad",
           "date": "2026-12-31T13:15:31.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "Я сделал игру в слова для друзей. Потом за стол сели нейросети",
-          "summary": "Всё начиналось с желания играть в слова с друзьями по пятницам. Теперь у нас есть собственный бенчмарк языковых моделей, сражения ИИ-агентов через MCP и «Судный день», в котором за человечество играешь сам, а против…",
-          "link": "https://habr.com/ru/articles/1126826/?utm_campaign=1126826&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · ИИ",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-31T12:29:31.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "Стеганография в Chain of Thought. Что на самом деле нашел мой детектор с AUROC 1.0",
-          "summary": "Пожалуй, это самый сложный и неоднозначный проект из всех, над которыми я работала в этом году. Причем AUROC 1.0 я получила практически в самом начале работы…",
-          "link": "https://habr.com/ru/articles/1127180/?utm_campaign=1127180&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · ИИ",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
-          "date": "2026-12-31T11:57:43.000Z",
           "category": "misc"
         }
       ]
