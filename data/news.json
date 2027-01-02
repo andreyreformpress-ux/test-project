@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T18:42:39.292Z",
-  "updatedAtLocal": "01 января 2027 г. в 21:42",
+  "updatedAt": "2027-01-02T00:27:24.843Z",
+  "updatedAtLocal": "02 января 2027 г. в 03:27",
   "failedSources": [
     "Интерфакс"
   ],
@@ -11,6 +11,16 @@
       "id": "models",
       "label": "Модели и релизы",
       "items": [
+        {
+          "title": "Agnes AI выпустила открытую модель для кода и агентов Agnes 3.1 Flash. Большую таблицу n-грамм движок держит в",
+          "summary": "Agnes AI выпустила открытую модель для кода и агентов Agnes 3.1 Flash. Большую таблицу n-грамм движок держит в обычной оперативке, а не в видеопамяти, так что в 4-битном кванте её уже запустили на одной 32-гигабайтной…",
+          "link": "https://t.me/neuro_channel/3408",
+          "source": "Нейросети · Инструменты",
+          "type": "telegram",
+          "sourceUrl": "https://t.me/neuro_channel",
+          "date": "2027-01-01T21:31:04.000Z",
+          "category": "models"
+        },
         {
           "title": "Четыре человека за 60 дней обучили ИИ-модель на 2,66 трлн параметров, которая обходит DeepSeek V4 Pro",
           "summary": "",
@@ -49,16 +59,6 @@
           "type": "telegram",
           "sourceUrl": "https://t.me/neuro_channel",
           "date": "2027-01-01T06:22:01.000Z",
-          "category": "models"
-        },
-        {
-          "title": "SpaceX представила Grok 5 — одну из сильнейших моделей ИИ",
-          "summary": "",
-          "link": "https://www.ixbt.com/news/2027/01/01/spacex-predstavila-grok-5-odnu-iz-silneisix-modelei-ii.html",
-          "source": "iXBT",
-          "type": "site",
-          "sourceUrl": "https://www.ixbt.com/export/news.rss",
-          "date": "2027-01-01T00:40:00.000Z",
           "category": "models"
         },
         {
@@ -500,6 +500,16 @@
       "label": "Регулирование",
       "items": [
         {
+          "title": "Кравцов назвал искусственный интеллект вызовом для системы образования",
+          "summary": "Министр просвещения подчеркнул, что не воспринимает ИИ как \"волшебную палочку\"",
+          "link": "https://tass.ru/obschestvo/28471355",
+          "source": "ТАСС",
+          "type": "site",
+          "sourceUrl": "https://tass.ru/rss/v2.xml",
+          "date": "2027-01-01T23:14:37.000Z",
+          "category": "policy"
+        },
+        {
           "title": "Крах FTX, суд над ИИ, расцвет The Sun: кино на новогодние каникулы",
           "summary": "Подборка фильмов, мультфильмов и сериалов 2026 года о технологиях и бизнесе для тех, кто уже посмотрел «Увидеть всё» и «Социальную расплату» и ждёт «Искусственный интеллект».",
           "link": "https://vc.ru/media/3364045-filmy-o-tehnologiyah-i-biznese-na-novogodnie-kanikuly?from=rss",
@@ -517,16 +527,6 @@
           "type": "site",
           "sourceUrl": "https://vc.ru/rss",
           "date": "2027-01-01T09:53:00.000Z",
-          "category": "policy"
-        },
-        {
-          "title": "Claude шпионил за пользователями — владельцы платных и бесплатных аккаунтов подали в суд",
-          "summary": "",
-          "link": "https://www.ixbt.com/news/2027/01/01/claude-spionil-za-polzovateliami-vladelcy-platnyx-i-besplatnyx-akkauntov-podali-v-sud.html",
-          "source": "iXBT",
-          "type": "site",
-          "sourceUrl": "https://www.ixbt.com/export/news.rss",
-          "date": "2026-12-31T23:54:00.000Z",
           "category": "policy"
         },
         {
@@ -656,7 +656,17 @@
       "label": "Применение и инструменты",
       "items": [
         {
-          "title": "Codex отправлял в OpenAI исходный код пользователей даже при отключённой аналитике",
+          "title": "Новости и курьёзы ИИ, поиска и маркетинга, 1 января 2027",
+          "summary": "Новости и курьёзы ИИ, поиска и маркетинга: 1 января 2027 Как убрать с сайта 100 тысяч ИИ-страниц, Grok 5, цены Gemini, продажи через Алису, реклама в MAX и GEO-инструменты с ценами. Выпуск 1 января 2027. Читать далее",
+          "link": "https://habr.com/ru/articles/1127502/?utm_campaign=1127502&utm_source=habrahabr&utm_medium=rss",
+          "source": "Хабр · ИИ",
+          "type": "site",
+          "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
+          "date": "2027-01-01T21:40:05.000Z",
+          "category": "applications"
+        },
+        {
+          "title": "Codex отправлял в OpenAI исходный код пользователей даже при отключённой аналитике",
           "summary": "OpenAI признали , что с июня десктопное приложение Codex отправляло на серверы компании незакоммиченные изменения из локальных Git-репозиториев…",
           "link": "https://habr.com/ru/articles/1127476/?utm_campaign=1127476&utm_source=habrahabr&utm_medium=rss",
           "source": "Хабр · ИИ",
@@ -844,16 +854,6 @@
           "sourceUrl": "https://www.cnews.ru/inc/rss/news.xml",
           "date": "2026-12-30T07:08:00.000Z",
           "category": "applications"
-        },
-        {
-          "title": "дAIджест — новости о развитии ИИ | 26–29 декабря 2026",
-          "summary": "дAIджест - новости о развитии ИИ | 26–29 декабря 2026 Эти три дня прошли под знаком доверия к закрытым ИИ-сервисам: Anthropic убрала скрытый сбор данных, исследователи недовольны ограничениями Claude, а у Google украли…",
-          "link": "https://habr.com/ru/articles/1126900/?utm_campaign=1126900&utm_source=habrahabr&utm_medium=rss",
-          "source": "Хабр · Машинное обучение",
-          "type": "site",
-          "sourceUrl": "https://habr.com/ru/rss/hubs/machine_learning/all/?fl=ru",
-          "date": "2026-12-30T06:58:00.000Z",
-          "category": "applications"
         }
       ]
     },
@@ -861,6 +861,36 @@
       "id": "misc",
       "label": "Разное",
       "items": [
+        {
+          "title": "В Antigravity снова восстановят всю квоту Gemini: Варун Мохан решил начать год со сброса",
+          "summary": "В Antigravity снова восстановят всю квоту Gemini: Варун Мохан решил начать год со сброса. Прошлый был всего четыре дня назад.У меня вот и так через 23 часа сбросилось бы, теперь надо как-то срочно тратить лимиты…",
+          "link": "https://t.me/neuro_channel/3409",
+          "source": "Нейросети · Инструменты",
+          "type": "telegram",
+          "sourceUrl": "https://t.me/neuro_channel",
+          "date": "2027-01-01T23:35:43.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "ИИ помог учёным повысить эффективность сверхпроводящих магнитов в 15 раз",
+          "summary": "",
+          "link": "https://www.ixbt.com/news/2027/01/02/ii-pomog-ucenym-povysit-effektivnost-sverxprovodiashhix-magnitov-v-15-raz.html",
+          "source": "iXBT",
+          "type": "site",
+          "sourceUrl": "https://www.ixbt.com/export/news.rss",
+          "date": "2027-01-01T23:12:00.000Z",
+          "category": "misc"
+        },
+        {
+          "title": "В начале года у ИИ-провайдеров меняются тарифы, правила кэша, лимиты и список рабочих моделей, подготовил краткий",
+          "summary": "В начале года у ИИ-провайдеров меняются тарифы, правила кэша, лимиты и список рабочих моделей, подготовил краткий обзор что изменится в ближайшем будущем.🔘 Google Flash и TTS. Gemini 3.8 и 3…",
+          "link": "https://t.me/neuro_channel/3407",
+          "source": "Нейросети · Инструменты",
+          "type": "telegram",
+          "sourceUrl": "https://t.me/neuro_channel",
+          "date": "2027-01-01T20:03:20.000Z",
+          "category": "misc"
+        },
         {
           "title": "С Новым годом! Ваши разговоры, возможно, теперь слушаем не только мы. Утечка данных Plaud AI",
           "summary": "Первого января 2027 года в 02:37 по Москве меня поздравил Plaud. Компания сообщила, что посторонний получил доступ к её облачному хранилищу в AWS. Среди пострадавших оказались и мои файлы…",
@@ -879,26 +909,6 @@
           "type": "site",
           "sourceUrl": "https://habr.com/ru/rss/hubs/artificial_intelligence/all/?fl=ru",
           "date": "2027-01-01T17:45:33.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "Будущий спикер палаты представителей США предложил замедлить развитие ИИ",
-          "summary": "",
-          "link": "https://ria.ru/20270101/ii-2142854130.html",
-          "source": "РИА Новости",
-          "type": "site",
-          "sourceUrl": "https://ria.ru/export/rss2/archive/index.xml",
-          "date": "2027-01-01T17:37:40.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "В Нью-Йорке разработчиков ИИ обязали сообщать о критических инцидентах за 72 часа",
-          "summary": "Их в том числе обязали ежеквартально представлять властям штата оценки рисков наступления катастрофических последствий, разрабатывать и обнародовать комплексные меры обеспечения безопасности своих технологий",
-          "link": "https://tass.ru/mezhdunarodnaya-panorama/28471189",
-          "source": "ТАСС",
-          "type": "site",
-          "sourceUrl": "https://tass.ru/rss/v2.xml",
-          "date": "2027-01-01T17:25:32.000Z",
           "category": "misc"
         },
         {
@@ -1049,16 +1059,6 @@
           "type": "site",
           "sourceUrl": "https://www.ixbt.com/export/news.rss",
           "date": "2027-01-01T07:48:00.000Z",
-          "category": "misc"
-        },
-        {
-          "title": "Сбивают навязанные допы на тысячи долларов: ИИ-агенты начали сами торговаться с автодилерами за лучшую цену",
-          "summary": "",
-          "link": "https://www.ixbt.com/news/2027/01/01/sbivaiut-naviazannye-dopy-na-tysiaci-dollarov-ii-agenty-nacali-sami-torgovatsia-s-avtodilerami-za-lucsuiu-cenu.html",
-          "source": "iXBT",
-          "type": "site",
-          "sourceUrl": "https://www.ixbt.com/export/news.rss",
-          "date": "2027-01-01T07:31:00.000Z",
           "category": "misc"
         }
       ]
